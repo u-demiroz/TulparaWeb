@@ -73,8 +73,8 @@
     "app_id": "aero_comply",
     "name": "Aero Comply",
     "icon_url": "https://tulpara.com/icons/aero_comply.png",
-    "ios_store_link": "",
-    "android_store_link": "",
+    "ios_store_link": "https://apps.apple.com/us/app/easafollower/id6789618860",
+    "android_store_link": "https://play.google.com/store/apps/details?id=com.easafollower",
     "active": true,
     "description": {
       "tr": "Uçuş ve havacılık uyumluluk süreçlerinizi profesyonelce yönetin. (Çok Yakında!)",
