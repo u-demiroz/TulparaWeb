@@ -1,96 +1,125 @@
 {
- "_aciklama": "Paylasim kuyrugu. Gunluk 'Sosyal medya turu' gorevi, zamani gelmis ve durumu 'hazir' olan gonderiyi yayinlar, durumu 'yayinda' yapar ve yayin_id yazar. Saatler Istanbul saatidir. 'bekliyor' = hesap bagli degil, yayinlanmaz.",
- "posts": [
-  {
-   "id": "bn1",
-   "brand": "betanatura",
-   "date": "2026-12-21",
-   "time": "19:13",
-   "status": "hazir",
-   "slides": 2,
-   "aspect": "1:1",
-   "caption": "Meet BetaNatura Berberine + Synbiotic 🌿\n\nOne daily routine with 9 ingredients: 900 mg berberine HCL, 5 billion CFU probiotics, prebiotic fiber, Ceylon cinnamon, green tea, ginger root, zinc and piperine.\n\n3 capsules a day with water, as directed on the label.\n\nAvailable on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #guthealth #probiotics #wellnessroutine #supplements"
-  },
-  {
-   "id": "at1",
-   "brand": "aftertext",
-   "date": "2026-12-21",
-   "time": "21:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "\"idk maybe\" is not an answer. It's a strategy. 🫠\n\nWe ran a made-up (but painfully familiar) chat through After Text. Ghost risk: 85%.\n\nDrop the vaguest reply you've ever received in the comments 👇\n\nRoast your own chat: link in bio.\n\n#texting #datingadvice #redflags #situationship #relatable #aftertext"
-  },
-  {
-   "id": "tr1",
-   "brand": "trivair",
-   "date": "2026-12-22",
-   "time": "21:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "5 airport codes. No Googling. ✈️\n\nComment your score before you swipe to the answers. 5/5 means you're ready for a TrivAir duel.\n\n#aviation #avgeek #airportcodes #aviationquiz #planespotting #pilotlife #trivair"
-  },
-  {
-   "id": "at2",
-   "brand": "aftertext",
-   "date": "2026-12-23",
-   "time": "21:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "5 texts that sound fine but aren't. How many did you get this month? 🚩\n\nSave this for the next time someone says \"we should hang out sometime\".\n\nAfter Text scores the effort balance of any chat: link in bio.\n\n#redflags #texting #datingtips #relatable #situationship #aftertext"
-  },
-  {
-   "id": "bn2",
-   "brand": "betanatura",
-   "date": "2026-12-24",
-   "time": "19:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "No supplement replaces the basics. 💧🥗🚶\n\n5 small habits that make any wellness routine work. Which one are you starting this week?\n\nBetaNatura Berberine + Synbiotic: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#wellnessroutine #healthyhabits #betanatura #guthealth #dailyroutine"
-  },
-  {
-   "id": "at3",
-   "brand": "aftertext",
-   "date": "2026-12-25",
-   "time": "21:13",
-   "status": "hazir",
-   "slides": 4,
-   "caption": "Merry Christmas from the After Text AI, which has already judged your holiday texts. 🎄\n\n\"u too\" after 13 hours is a choice.\n\nCheck your holiday chats (for entertainment, obviously): link in bio.\n\n#merrychristmas #texting #relatable #datingadvice #aftertext"
-  },
-  {
-   "id": "bn3",
-   "brand": "betanatura",
-   "date": "2026-12-26",
-   "time": "19:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "Not all cinnamon is the same. 🌿\n\nCeylon (Cinnamomum verum) and cassia (Cinnamomum cassia) are two different spices. Cassia is the type most often sold in stores, and it contains much more coumarin than Ceylon.\n\nThat's why BetaNatura Berberine + Synbiotic uses Ceylon cinnamon.\n\nWhich one is in your kitchen?\n\nLink in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#ceyloncinnamon #cinnamon #ingredients #betanatura #wellnessroutine #supplements"
-  },
-  {
-   "id": "tr2",
-   "brand": "trivair",
-   "date": "2026-12-26",
-   "time": "21:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "Passengers know LHR. Pilots say EGLL. 🛫\n\nEvery airport has a 3-letter IATA code and a 4-letter ICAO code. How many of these 5 can you match?\n\nNew questions every day in the Daily Aviation Challenge.\n\n#aviation #avgeek #icao #iata #pilotlife #aviationquiz #trivair"
-  },
-  {
-   "id": "bn4",
-   "brand": "betanatura",
-   "date": "2026-12-28",
-   "time": "19:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "Probiotic, prebiotic, synbiotic: three label words, explained. 🦠🌾\n\nProbiotics: live microorganisms that, in adequate amounts, confer a health benefit.\nPrebiotics: substrates, like certain fibers, selectively used by your gut microbes.\nSynbiotics: both, combined in one product.\n\n(Definitions based on the International Scientific Association for Probiotics and Prebiotics.)\n\nBetaNatura Berberine + Synbiotic pairs 5 billion CFU probiotics with inulin and FOS to support gut health. Link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#guthealth #probiotics #prebiotics #synbiotic #betanatura #supplements"
-  },
-  {
-   "id": "bn5",
-   "brand": "betanatura",
-   "date": "2026-12-31",
-   "time": "19:13",
-   "status": "hazir",
-   "slides": 5,
-   "caption": "A new habit takes longer than 21 days. 📅\n\nIn a well-known study (Lally et al., European Journal of Social Psychology, 2010), a new daily behavior took 66 days on average to feel automatic, with a range of 18 to 254 days. A single missed day had little impact.\n\nSo don't aim for perfect. Aim for day 66.\n\nWhat habit are you building in 2027? Happy New Year from BetaNatura. 🥂\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#newyear2027 #healthyhabits #wellnessroutine #betanatura #consistency"
-  }
- ]
+  "_aciklama": "Paylasim kuyrugu. Gunluk 'Sosyal medya turu' gorevi, zamani gelmis ve durumu 'hazir' olan gonderiyi yayinlar, durumu 'yayinda' yapar ve yayin_id yazar. Saatler Istanbul saatidir. 'bekliyor' = hesap bagli degil, yayinlanmaz.",
+  "posts": [
+    {
+      "id": "bn1",
+      "brand": "betanatura",
+      "date": "2026-12-21",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 2,
+      "aspect": "1:1",
+      "caption": "Meet BetaNatura Berberine + Synbiotic 🌿\n\nOne daily routine with 9 ingredients: 900 mg berberine HCL, 5 billion CFU probiotics, prebiotic fiber, Ceylon cinnamon, green tea, ginger root, zinc and piperine.\n\n3 capsules a day with water, as directed on the label.\n\nAvailable on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #guthealth #probiotics #wellnessroutine #supplements"
+    },
+    {
+      "id": "at1",
+      "brand": "aftertext",
+      "date": "2026-12-21",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "\"idk maybe\" is not an answer. It's a strategy. 🫠\n\nWe ran a made-up (but painfully familiar) chat through After Text. Ghost risk: 85%.\n\nDrop the vaguest reply you've ever received in the comments 👇\n\nRoast your own chat: link in bio.\n\n#texting #datingadvice #redflags #situationship #relatable #aftertext"
+    },
+    {
+      "id": "tr1",
+      "brand": "trivair",
+      "date": "2026-12-22",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "5 airport codes. No Googling. ✈️\n\nComment your score before you swipe to the answers. 5/5 means you're ready for a TrivAir duel.\n\n#aviation #avgeek #airportcodes #aviationquiz #planespotting #pilotlife #trivair"
+    },
+    {
+      "id": "at2",
+      "brand": "aftertext",
+      "date": "2026-12-23",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "5 texts that sound fine but aren't. How many did you get this month? 🚩\n\nSave this for the next time someone says \"we should hang out sometime\".\n\nAfter Text scores the effort balance of any chat: link in bio.\n\n#redflags #texting #datingtips #relatable #situationship #aftertext"
+    },
+    {
+      "id": "bn2",
+      "brand": "betanatura",
+      "date": "2026-12-24",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "No supplement replaces the basics. 💧🥗🚶\n\n5 small habits that make any wellness routine work. Which one are you starting this week?\n\nBetaNatura Berberine + Synbiotic: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#wellnessroutine #healthyhabits #betanatura #guthealth #dailyroutine"
+    },
+    {
+      "id": "at3",
+      "brand": "aftertext",
+      "date": "2026-12-25",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 4,
+      "caption": "Merry Christmas from the After Text AI, which has already judged your holiday texts. 🎄\n\n\"u too\" after 13 hours is a choice.\n\nCheck your holiday chats (for entertainment, obviously): link in bio.\n\n#merrychristmas #texting #relatable #datingadvice #aftertext"
+    },
+    {
+      "id": "bn3",
+      "brand": "betanatura",
+      "date": "2026-12-26",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "Not all cinnamon is the same. 🌿\n\nCeylon (Cinnamomum verum) and cassia (Cinnamomum cassia) are two different spices. Cassia is the type most often sold in stores, and it contains much more coumarin than Ceylon.\n\nThat's why BetaNatura Berberine + Synbiotic uses Ceylon cinnamon.\n\nWhich one is in your kitchen?\n\nLink in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#ceyloncinnamon #cinnamon #ingredients #betanatura #wellnessroutine #supplements"
+    },
+    {
+      "id": "tr2",
+      "brand": "trivair",
+      "date": "2026-12-26",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "Passengers know LHR. Pilots say EGLL. 🛫\n\nEvery airport has a 3-letter IATA code and a 4-letter ICAO code. How many of these 5 can you match?\n\nNew questions every day in the Daily Aviation Challenge.\n\n#aviation #avgeek #icao #iata #pilotlife #aviationquiz #trivair"
+    },
+    {
+      "id": "bn4",
+      "brand": "betanatura",
+      "date": "2026-12-28",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "Probiotic, prebiotic, synbiotic: three label words, explained. 🦠🌾\n\nProbiotics: live microorganisms that, in adequate amounts, confer a health benefit.\nPrebiotics: substrates, like certain fibers, selectively used by your gut microbes.\nSynbiotics: both, combined in one product.\n\n(Definitions based on the International Scientific Association for Probiotics and Prebiotics.)\n\nBetaNatura Berberine + Synbiotic pairs 5 billion CFU probiotics with inulin and FOS to support gut health. Link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#guthealth #probiotics #prebiotics #synbiotic #betanatura #supplements"
+    },
+    {
+      "id": "bn5",
+      "brand": "betanatura",
+      "date": "2026-12-31",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "A new habit takes longer than 21 days. 📅\n\nIn a well-known study (Lally et al., European Journal of Social Psychology, 2010), a new daily behavior took 66 days on average to feel automatic, with a range of 18 to 254 days. A single missed day had little impact.\n\nSo don't aim for perfect. Aim for day 66.\n\nWhat habit are you building in 2027? Happy New Year from BetaNatura. 🥂\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#newyear2027 #healthyhabits #wellnessroutine #betanatura #consistency"
+    },
+    {
+      "id": "bn6",
+      "brand": "betanatura",
+      "date": "2027-01-02",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 2,
+      "aspect": "1:1",
+      "caption": "Why the capsule matters too 💊\n\nBetaNatura uses DRcaps® delayed-release capsules, designed to pass through the stomach and open later in the digestive tract, where release matters most.\n\n900 mg berberine + 5 billion CFU probiotics, 3 capsules a day.\n\nAvailable on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #probiotics #supplements #wellnessroutine"
+    },
+    {
+      "id": "bn7",
+      "brand": "betanatura",
+      "date": "2027-01-04",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 2,
+      "aspect": "1:1",
+      "caption": "What's inside? Every amount, on the label 🔍\n\nBerberine HCl 900 mg · Ceylon cinnamon 150 mg · Inulin 150 mg · FOS 150 mg · Green tea extract 200 mg · Ginger root 75 mg · Probiotics 5 billion CFU · Piperine 10 mg · Zinc 10 mg\n\nWhich ingredient did you not expect? Tell us in the comments.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #ceyloncinnamon #guthealth #cleanlabel"
+    },
+    {
+      "id": "bn8",
+      "brand": "betanatura",
+      "date": "2027-01-07",
+      "time": "19:13",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Your daily routine, simplified ✨\n\n3 capsules a day. 90 capsules per bottle. A 30-day supply of our 9-in-1 symbiotic formula.\n\nNew year, consistent habits. Available on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #newyearroutine #berberine #dailyroutine #supplements"
+    }
+  ]
 }
