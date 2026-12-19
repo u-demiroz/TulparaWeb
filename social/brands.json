@@ -2,8 +2,8 @@
   "betanatura": {
     "name": "BetaNatura",
     "priority": 1,
-    "status": "bekliyor",
-    "blocker": "Instagram hesabi Zapier'a bagli degil; hesap adi ve Amazon magaza linki bekleniyor",
+    "status": "aktif",
+    "blocker": "",
     "language": "en",
     "colors": {
       "bg": "#0c2f33",
@@ -15,11 +15,16 @@
       "on_accent": "#0c2f33"
     },
     "logo": "betanatura.png",
-    "rules": "Takviye urunu: yalnizca yapi-islev ifadeleri, hastalik iddiasi yok; gerekirse 'These statements have not been evaluated by the FDA' uyarisi. 'Regulates blood glucose', hastalik tedavisi/onleme, ilac (GLP-1 ilaci) karsilastirmasi gibi iddialar kullanilmaz; 'supports', 'helps maintain' dili; caption sonunda FDA uyarisi.",
-    "handle": "",
+    "rules": "Takviye urunu: yalnizca yapi-islev ifadeleri, hastalik iddiasi yok; gerekirse 'These statements have not been evaluated by the FDA' uyarisi. 'Regulates blood glucose', hastalik tedavisi/onleme, ilac (GLP-1 ilaci) karsilastirmasi gibi iddialar kullanilmaz; 'supports', 'helps maintain' dili; caption sonunda FDA uyarisi. Ad/metinde 'GLP-1' gecmez (Ugur karari 19 Ara); urun 'BetaNatura Berberine + Synbiotic' diye anilir. Amazon gorsellerinden yalnizca sise (img-1-1) ve formul (img-4) kullanilir; digerlerinde iddia ikonlari var.",
+    "handle": "@betanatura.global",
     "audience": "ABD, 30-55 yas, kilo yonetimi ve metabolik saglikla ilgilenen yetiskinler (Amazon musterisi)",
     "cadence": "haftada 3 (Pzt, Per, Cmt 19:13 Istanbul = ABD sabahi)",
-    "product": "GLP-1 Weight Loss Support: 9'u 1 arada simbiyotik formul (Berberine HCL 900 mg, 5 milyar CFU probiyotik, Seylan tarcini 150 mg, yesil cay, inulin, FOS, zencefil, piperin, cinko); 90 kapsul, gunde 3 kapsul yemekten once"
+    "product": "GLP-1 Weight Loss Support: 9'u 1 arada simbiyotik formul (Berberine HCL 900 mg, 5 milyar CFU probiyotik, Seylan tarcini 150 mg, yesil cay, inulin, FOS, zencefil, piperin, cinko); 90 kapsul, gunde 3 kapsul yemekten once",
+    "instagram": {
+      "connection_id": "02aa3e3c-104a-8fe3-85d0-6b4ee13aea66",
+      "page_id": "17841477657191863",
+      "facebook_page_id": "1496726376863811"
+    }
   },
   "aerocomply": {
     "name": "Aero Comply",
