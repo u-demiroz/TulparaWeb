@@ -1,0 +1,129 @@
+{
+  "betanatura": {
+    "name": "BetaNatura",
+    "priority": 1,
+    "status": "bekliyor",
+    "blocker": "Instagram hesabi Zapier'a bagli degil; hesap adi ve Amazon magaza linki bekleniyor",
+    "language": "en",
+    "colors": {
+      "bg": "#0c2f33",
+      "card": "#134046",
+      "text": "#ffffff",
+      "muted": "#b5d0cc",
+      "accent": "#e6df4f",
+      "accent2": "#1aa39a",
+      "on_accent": "#0c2f33"
+    },
+    "logo": "betanatura.png",
+    "rules": "Takviye urunu: yalnizca yapi-islev ifadeleri, hastalik iddiasi yok; gerekirse 'These statements have not been evaluated by the FDA' uyarisi. 'Regulates blood glucose', hastalik tedavisi/onleme, ilac (GLP-1 ilaci) karsilastirmasi gibi iddialar kullanilmaz; 'supports', 'helps maintain' dili; caption sonunda FDA uyarisi.",
+    "handle": "",
+    "audience": "ABD, 30-55 yas, kilo yonetimi ve metabolik saglikla ilgilenen yetiskinler (Amazon musterisi)",
+    "cadence": "haftada 3 (Pzt, Per, Cmt 19:13 Istanbul = ABD sabahi)",
+    "product": "GLP-1 Weight Loss Support: 9'u 1 arada simbiyotik formul (Berberine HCL 900 mg, 5 milyar CFU probiyotik, Seylan tarcini 150 mg, yesil cay, inulin, FOS, zencefil, piperin, cinko); 90 kapsul, gunde 3 kapsul yemekten once"
+  },
+  "aerocomply": {
+    "name": "Aero Comply",
+    "priority": 2,
+    "status": "bekliyor",
+    "blocker": "Instagram hesabi yok; LinkedIn icin Tulpara Studio sirket sayfasi acilmali",
+    "language": "en",
+    "audience": "Kurumlarin ic denetcileri (Part-145, Part-CAMO, Part-ORO), kalite muduru",
+    "channels": [
+      "linkedin"
+    ],
+    "colors": {
+      "bg": "#07111f",
+      "card": "#10213a",
+      "text": "#eef4ff",
+      "muted": "#8fa6c4",
+      "accent": "#3fa9f5",
+      "accent2": "#7fd1ff"
+    },
+    "logo": "aerocomply.png",
+    "rules": "THY adi ve THY'ye ait dokuman kullanilmaz. Kurumsal, sakin ton."
+  },
+  "tabela101": {
+    "name": "101 Tabela",
+    "priority": 3,
+    "status": "bekliyor",
+    "blocker": "Instagram hesabi yok (Tulpara Studio Meta portfoyunde acilmali)",
+    "language": "tr",
+    "colors": {
+      "bg": "#0d3b26",
+      "card": "#14502f",
+      "text": "#fffdf5",
+      "muted": "#c9dccd",
+      "accent": "#e53935",
+      "accent2": "#ffd54f"
+    },
+    "logo": ""
+  },
+  "aftertext": {
+    "name": "After Text",
+    "priority": 4,
+    "status": "aktif",
+    "language": "en",
+    "handle": "",
+    "audience": "16-30 yas, flort/arkadaslik mesajlari, eglenceli 'roast' tonu",
+    "instagram": {
+      "connection_id": "02aa3e3c-104a-8fe3-85d0-6b4ee13aea66",
+      "page_id": "17841424189872999"
+    },
+    "cadence": "haftada 3 (Pzt, Car, Cum 21:13 Istanbul)",
+    "colors": {
+      "bg": "#0a0710",
+      "card": "#1a1222",
+      "text": "#ffffff",
+      "muted": "#b3a6c4",
+      "accent": "#ff2d87",
+      "accent2": "#8b3dff"
+    },
+    "logo": "aftertext.png",
+    "rules": "Gercek kisilere ait sohbet kullanilmaz, ornek sohbetler uydurma ve anonim. 13+ uygun icerik, kufur yok."
+  },
+  "fluentair": {
+    "name": "FluentAir",
+    "priority": 5,
+    "status": "aktif",
+    "note": "1 Ocak 2027'ye kadar ayri zamanlanmis gorevlerle paylasim planli; o tarihten sonra bu kuyruga gecer",
+    "language": "en",
+    "audience": "ICAO Level 4 sinavina hazirlanan pilotlar ve ATC",
+    "instagram": {
+      "connection_id": "02aa3e3c-104a-8fe3-85d0-6b4ee13aea66",
+      "page_id": "17841414654004980"
+    },
+    "cadence": "haftada 3",
+    "colors": {
+      "bg": "#071423",
+      "card": "#0f2742",
+      "text": "#f2f7ff",
+      "muted": "#9db3cc",
+      "accent": "#2f9bff",
+      "accent2": "#18c3b0"
+    },
+    "logo": "fluentair.png",
+    "rules": "Yalnizca Ingilizce. IELTS/Cambridge kitaplarindan icerik alinmaz."
+  },
+  "trivair": {
+    "name": "TrivAir",
+    "priority": 6,
+    "status": "aktif",
+    "language": "en",
+    "audience": "Havacilik meraklilari, spotterlar, pilotlar",
+    "instagram": {
+      "connection_id": "02aa3e3c-104a-8fe3-85d0-6b4ee13aea66",
+      "page_id": "17841438032966772"
+    },
+    "cadence": "haftada 2 (Sal, Cmt 21:13 Istanbul)",
+    "colors": {
+      "bg": "#10161f",
+      "card": "#1c2633",
+      "text": "#ffffff",
+      "muted": "#a3b0bf",
+      "accent": "#ff8a1f",
+      "accent2": "#ffb347"
+    },
+    "logo": "trivair.png",
+    "rules": "Havayolu logolari gorselde kullanilmaz; soru dogrulugu kaynakla kontrol edilir."
+  }
+}

@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at2","slides":[
+ {"type":"hook","kicker":"Save this","title":"5 texts that sound fine but aren't","sub":"Swipe and count how many you've received this month."},
+ {"type":"list","title":"Red flags in disguise","items":[["\"haha\"","To a long message you clearly thought about"],["\"we should hang out sometime\"","Sometime is not a day of the week"],["\"sorry, been so busy\"","Posted three stories in the meantime"]]},
+ {"type":"list","title":"…and two more","start":4,"items":[["\"k\"","One letter. Zero effort."],["\"you up?\"","At 01:47. Every time."]]},
+ {"type":"quote","text":"Effort balance: You 82% · Them 18%","sub":"After Text scores who is carrying the conversation."},
+ {"type":"cta","title":"How many did you get?","sub":"Tell us in the comments, then let After Text judge the full chat.","button":"Try After Text"}
+]}

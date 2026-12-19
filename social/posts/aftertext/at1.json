@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at1","slides":[
+ {"type":"hook","kicker":"Decode the drama","title":"\"idk maybe\"\nWhat does it actually mean?","sub":"We ran a real-looking (totally made up) chat through After Text."},
+ {"type":"chat","title":"The chat","messages":[["me","Hey, are we still on for tonight?"],["them","idk maybe. ill lyk"],["me","Okay, just let me know soon so I can plan"],["them","👍"]],"caption":"One question. Two dodges. One thumbs up."},
+ {"type":"verdict","label":"The verdict","metrics":[["Ghost risk","85%"],["Interest","10%"]],"quote":"This conversation has more red flags than a matador convention.","note":"You asked for a plan. They gave you a weather forecast."},
+ {"type":"list","title":"What the AI noticed","items":[["Vague reply to a direct question","\"idk maybe\" keeps every door open except yours"],["Delay promise with no time","\"ill lyk\" rarely comes with a when"],["Emoji-only answer","A thumbs up ends conversations, it doesn't continue them"]]},
+ {"type":"cta","title":"Roast your own chat","sub":"Paste it or upload a screenshot. Get the verdict in seconds.","button":"After Text · free"}
+]}

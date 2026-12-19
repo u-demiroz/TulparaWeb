@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr2","slides":[
+ {"type":"hook","kicker":"Same airport, two codes","title":"Every airport has an IATA code and an ICAO code.","sub":"Passengers see the 3-letter one. Pilots and controllers use the 4-letter one. Can you match them?"},
+ {"type":"quote","text":"EGLL · KJFK · OMDB · LTFM · RJTT","sub":"Which airports are these? Swipe for the answers."},
+ {"type":"list","title":"Answers","items":[["EGLL = LHR","London Heathrow"],["KJFK = JFK","New York JFK"],["OMDB = DXB","Dubai International"]]},
+ {"type":"list","title":"Answers","start":4,"items":[["LTFM = IST","Istanbul Airport"],["RJTT = HND","Tokyo Haneda"]]},
+ {"type":"cta","title":"New questions every day","sub":"Daily Aviation Challenge: 5 questions, a leaderboard and your streak.","button":"Play TrivAir · free"}
+]}

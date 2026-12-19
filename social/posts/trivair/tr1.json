@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr1","slides":[
+ {"type":"hook","kicker":"Airport codes quiz","title":"5 codes.\nHow many can you name without Googling?","sub":"Answers from slide 3. No cheating."},
+ {"type":"quote","text":"1. NRT\n2. YYZ\n3. CPT\n4. GRU\n5. AKL","sub":"Write your answers in the comments, then swipe."},
+ {"type":"list","title":"Answers","items":[["NRT · Tokyo Narita","Japan"],["YYZ · Toronto Pearson","Canada"],["CPT · Cape Town","South Africa"]]},
+ {"type":"list","title":"Answers","start":4,"items":[["GRU · São Paulo Guarulhos","Brazil"],["AKL · Auckland","New Zealand"]]},
+ {"type":"cta","title":"Got 5/5? Prove it in a duel","sub":"Thousands of aviation questions. Challenge a friend or a random opponent.","button":"Play TrivAir · free"}
+]}

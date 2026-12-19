@@ -1,0 +1,6 @@
+{"brand":"aftertext","id":"at3","slides":[
+ {"type":"hook","kicker":"Holiday edition","title":"Sent \"Merry Christmas\" at 00:01.\nGot a reply at 14:37.","sub":"Let's see what the AI thinks."},
+ {"type":"chat","title":"The chat","messages":[["me","Merry Christmas!! Hope you have the best day 🎄✨"],["them","u too"]],"caption":"13 hours and 36 minutes for two letters and a space."},
+ {"type":"verdict","label":"The verdict","metrics":[["Effort","You 94%"],["Interest","12%"]],"quote":"You sent a greeting card. They sent a receipt.","note":"Reply speed isn't everything, but matching energy says a lot."},
+ {"type":"cta","title":"Check your holiday chats","sub":"Free on iOS and Android. For entertainment, obviously.","button":"After Text · free"}
+]}
