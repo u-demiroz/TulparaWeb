@@ -45,8 +45,8 @@
   "tabela101": {
     "name": "101 Tabela",
     "priority": 3,
-    "status": "bekliyor",
-    "blocker": "Instagram hesabi yok (Tulpara Studio Meta portfoyunde acilmali)",
+    "status": "arka_plan",
+    "blocker": "Uğur 19 Ara: simdilik arka planda, icerik uretilmez",
     "language": "tr",
     "colors": {
       "bg": "#0d3b26",
