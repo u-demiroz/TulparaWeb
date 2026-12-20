@@ -1,0 +1,12 @@
+{
+  "id": "bnv1",
+  "marka": "betanatura",
+  "not": "Sabah rutini, ürün şişesi yok (etiket yazısı bozulmasın, iddia içermesin). WAN 3.0, 720p, 8 sn ≈ 80 kredi",
+  "endpoint": "/v1/text_to_video",
+  "body": {
+    "model": "wan3",
+    "promptText": "Vertical smartphone-style lifestyle video. Soft golden morning sunlight in a calm, minimal kitchen with light wood and plants. A woman's hand gently places two amber capsules on a small ceramic dish next to a glass of water and a cup of tea with a cinnamon stick. Slow gentle camera push-in, shallow depth of field, warm natural tones, steam rising from the tea. Photorealistic, calm and premium. No text, no logos, no people's faces.",
+    "ratio": "720:1280",
+    "duration": 8
+  }
+}

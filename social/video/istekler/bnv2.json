@@ -1,0 +1,13 @@
+{
+  "id": "bnv2",
+  "marka": "betanatura",
+  "not": "İçerik malzemeleri, ürün şişesi yok. Veo 3.1 Fast (karşılaştırma için), 720:1280, 8 sn, sessiz ≈ 80 kredi",
+  "endpoint": "/v1/text_to_video",
+  "body": {
+    "model": "veo3.1_fast",
+    "promptText": "Vertical macro slow-motion shot of Ceylon cinnamon sticks, fresh ginger slices and green leaves arranged on a natural stone surface. Deep teal background, soft sunbeam with floating dust particles, a few amber capsules rolling gently into frame. Slow orbiting camera, premium natural supplement brand aesthetic, photorealistic, rich detail. No text, no logos.",
+    "ratio": "720:1280",
+    "duration": 8,
+    "audio": false
+  }
+}
