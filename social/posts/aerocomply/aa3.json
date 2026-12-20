@@ -1,0 +1,6 @@
+{"brand":"aerocomply","id":"aa3","channel":"linkedin","slides":[
+ {"type":"hook","kicker":"Findings","title":"A finding is closed by evidence, not by a signature.","sub":"Part-145, Part-CAMO and Part-ORO ask for the same three steps."},
+ {"type":"list","title":"After a finding is notified","items":[["Identify the root cause","Not only the symptom the auditor saw."],["Define a corrective action plan","What changes, who owns it, by when."],["Demonstrate implementation","To the competent authority, within the agreed period."]]},
+ {"type":"quote","text":"145.A.95 · CAMO.A.150 · ORO.GEN.150","sub":"Same logic, three approvals."},
+ {"type":"cta","title":"Ask the rules.\nGet the citation.","sub":"Aero Comply: chat with the EASA Easy Access Rules library, answers with exact document references.","button":"easafollower.com"}
+]}

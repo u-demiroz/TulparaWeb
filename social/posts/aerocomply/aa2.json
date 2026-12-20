@@ -1,0 +1,41 @@
+{
+ "brand": "aerocomply",
+ "id": "aa2",
+ "channel": "linkedin",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Part-145 · Reg. (EU) 2021/1963",
+   "title": "Compliance monitoring in Part-145 is now part of the management system.",
+   "sub": "Applicable since 2 December 2022."
+  },
+  {
+   "type": "list",
+   "title": "Four points auditors check",
+   "items": [
+    [
+     "145.A.30(c)",
+     "The accountable manager nominates the person(s) managing the compliance monitoring function."
+    ],
+    [
+     "Independence",
+     "AMC: kept independent from the maintenance functions."
+    ],
+    [
+     "Who holds the role",
+     "AMC: the compliance monitoring manager should not be one of the 145.A.30(b) persons."
+    ],
+    [
+     "Accountable manager as CMM",
+     "Only with a risk assessment and/or mitigation plus authority agreement."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Check the exact wording in seconds",
+   "sub": "Aero Comply: chat with the EASA Easy Access Rules, answers with exact citations.",
+   "button": "easafollower.com"
+  }
+ ]
+}
