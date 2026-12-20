@@ -29,7 +29,7 @@
     "video": "Şimdilik video yok (20 Ara 2026, Uğur: üretilen deneme klipleri çok kötü bulundu). Sadece karusel/görsel."
   },
   "aerocomply": {
-    "name": "Aero Comply",
+    "name": "Avirule",
     "priority": 2,
     "status": "bekliyor",
     "blocker": "Instagram hesabi yok; LinkedIn icin Tulpara Studio sirket sayfasi acilmali",
@@ -47,7 +47,8 @@
       "accent2": "#7fd1ff"
     },
     "logo": "aerocomply.png",
-    "rules": "THY adi ve THY'ye ait dokuman kullanilmaz. Kurumsal, sakin ton."
+    "rules": "THY adi ve THY'ye ait dokuman kullanilmaz. Kurumsal, sakin ton.",
+    "rebrand": "20 Ara 2026: urun adi Avirule (eski Aero Comply), alan adi avirule.com; magaza adi 'Avirule: Audit Checklists'. Logo dosyasi (aerocomply.png) hala eski adi tasiyor; Avirule logosu gelince degistirilecek. Hedef kitle ic denetci, pilot degil."
   },
   "tabela101": {
     "name": "101 Tabela",

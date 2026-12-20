@@ -1,6 +1,42 @@
-{"brand":"aerocomply","id":"aa1","channel":"linkedin","slides":[
- {"type":"hook","kicker":"For compliance auditors","title":"One function.\nThree rule books.","sub":"Compliance monitoring sits at the same point in Part-145, Part-CAMO and Part-ORO."},
- {"type":"list","title":"Where it lives","items":[["145.A.200(a)(6)","Part-145 maintenance organisations"],["CAMO.A.200(a)(6)","Continuing airworthiness management organisations"],["ORO.GEN.200(a)(6)","Air operators (Part-ORO)"]]},
- {"type":"quote","text":"Same requirement: a function to monitor compliance with the relevant requirements.","sub":"Different AMC and GM behind each one. Read them per approval."},
- {"type":"cta","title":"Ask the rules.\nGet the citation.","sub":"Aero Comply lets you chat with the EASA Easy Access Rules library and answers with exact document references.","button":"easafollower.com"}
-]}
+{
+ "brand": "aerocomply",
+ "id": "aa1",
+ "channel": "linkedin",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "For compliance auditors",
+   "title": "One function.\nThree rule books.",
+   "sub": "Compliance monitoring sits at the same point in Part-145, Part-CAMO and Part-ORO."
+  },
+  {
+   "type": "list",
+   "title": "Where it lives",
+   "items": [
+    [
+     "145.A.200(a)(6)",
+     "Part-145 maintenance organisations"
+    ],
+    [
+     "CAMO.A.200(a)(6)",
+     "Continuing airworthiness management organisations"
+    ],
+    [
+     "ORO.GEN.200(a)(6)",
+     "Air operators (Part-ORO)"
+    ]
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Same requirement: a function to monitor compliance with the relevant requirements.",
+   "sub": "Different AMC and GM behind each one. Read them per approval."
+  },
+  {
+   "type": "cta",
+   "title": "Audit against the rule text.\nNot an old template.",
+   "sub": "Avirule builds EASA audit checklists from the current rule text, with exact references.",
+   "button": "avirule.com"
+  }
+ ]
+}

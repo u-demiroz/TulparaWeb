@@ -33,9 +33,9 @@
   },
   {
    "type": "cta",
-   "title": "Check the exact wording in seconds",
-   "sub": "Aero Comply: chat with the EASA Easy Access Rules, answers with exact citations.",
-   "button": "easafollower.com"
+   "title": "Audit against the exact wording",
+   "sub": "Avirule builds EASA audit checklists from the current rule text, with exact references.",
+   "button": "avirule.com"
   }
  ]
 }
