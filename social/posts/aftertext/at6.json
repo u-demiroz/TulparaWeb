@@ -1,0 +1,6 @@
+{"brand":"aftertext","id":"at6","slides":[
+ {"type":"hook","kicker":"New year edition","title":"New year.\nNew texting rules.","sub":"Three resolutions your chats will thank you for."},
+ {"type":"list","title":"The 2027 texting resolutions","items":[["Answer the question that was asked","Not a different, easier one"],["Put a day on the plan","\"Soon\" is not on any calendar"],["Stop decoding \"k\" at 2 a.m.","Or let the AI do it for you"]]},
+ {"type":"chat","title":"Resolution #2 in action","messages":[["me","We should get coffee this week"],["them","Yes! Thursday at 5?"],["me","Perfect, see you then ☕"]],"caption":"Three messages. One plan. No guessing."},
+ {"type":"cta","title":"Start the year with a verdict","sub":"Paste your last chat. See who's carrying it.","button":"After Text · free"}
+]}

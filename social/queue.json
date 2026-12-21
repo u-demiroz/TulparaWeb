@@ -2,33 +2,42 @@
   "_aciklama": "Paylasim kuyrugu. Gunluk 'Sosyal medya turu' gorevi, zamani gelmis ve durumu 'hazir' olan gonderiyi yayinlar, durumu 'yayinda' yapar ve yayin_id yazar. Saatler Istanbul saatidir. 'bekliyor' = hesap bagli degil, yayinlanmaz.",
   "posts": [
     {
-      "id": "at1",
-      "brand": "aftertext",
-      "date": "2026-12-21",
-      "time": "21:13",
-      "status": "hazir",
-      "slides": 5,
-      "caption": "\"idk maybe\" is not an answer. It's a strategy. 🫠\n\nWe ran a made-up (but painfully familiar) chat through After Text. Ghost risk: 85%.\n\nDrop the vaguest reply you've ever received in the comments 👇\n\nRoast your own chat: link in bio.\n\n#texting #datingadvice #redflags #situationship #relatable #aftertext"
-    },
-    {
       "id": "bn1",
       "brand": "betanatura",
       "date": "2026-12-21",
       "time": "19:13",
-      "status": "hazir",
+      "status": "yayinda",
       "slides": 2,
       "aspect": "1:1",
-      "caption": "Meet BetaNatura Berberine + Synbiotic 🌿\n\nOne daily routine with 9 ingredients: 900 mg berberine HCL, 5 billion CFU probiotics, prebiotic fiber, Ceylon cinnamon, green tea, ginger root, zinc and piperine.\n\n3 capsules a day with water, as directed on the label.\n\nAvailable on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #guthealth #probiotics #wellnessroutine #supplements"
+      "caption": "Meet BetaNatura Berberine + Synbiotic 🌿\n\nOne daily routine with 9 ingredients: 900 mg berberine HCL, 5 billion CFU probiotics, prebiotic fiber, Ceylon cinnamon, green tea, ginger root, zinc and piperine.\n\n3 capsules a day with water, as directed on the label.\n\nAvailable on Amazon: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#betanatura #berberine #guthealth #probiotics #wellnessroutine #supplements",
+      "yayin_id": "18658888744008476",
+      "permalink": "https://www.instagram.com/p/DhOF5u2jJ0Q/",
+      "yayin_tarihi": "2026-12-21T21:11"
     },
     {
       "id": "p2a",
       "brand": "fluentair",
       "date": "2026-12-21",
       "time": "21:07",
-      "status": "hazir",
+      "status": "yayinda",
       "slides": 6,
       "caption": "ATC edition. Controllers take the same ICAO language proficiency test as pilots: the same six criteria and the same Level 4 minimum.\n\nBoth answers are correct English. Only one of them shows the examiner what you can do: a clear sequence of events, the decision you made and why, and what you changed afterwards.\n\nControllers: how would you answer this question? Try it in a free mock exam with ATC scenarios. Link in bio.\n\n#AirTrafficControl #ATC #AirTrafficController #ATCO #ICAOEnglish #AviationEnglish #ICAOLevel4",
-      "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
+      "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi",
+      "yayin_id": "18111918196997989",
+      "permalink": "https://www.instagram.com/p/DhOF8hrDBMU/",
+      "yayin_tarihi": "2026-12-21T21:12"
+    },
+    {
+      "id": "at1",
+      "brand": "aftertext",
+      "date": "2026-12-21",
+      "time": "21:13",
+      "status": "yayinda",
+      "slides": 5,
+      "caption": "\"idk maybe\" is not an answer. It's a strategy. 🫠\n\nWe ran a made-up (but painfully familiar) chat through After Text. Ghost risk: 85%.\n\nDrop the vaguest reply you've ever received in the comments 👇\n\nRoast your own chat: link in bio.\n\n#texting #datingadvice #redflags #situationship #relatable #aftertext",
+      "yayin_id": "18392129998227413",
+      "permalink": "https://www.instagram.com/p/DhOF-7pMohM/",
+      "yayin_tarihi": "2026-12-21T21:12"
     },
     {
       "id": "tr1",
@@ -38,15 +47,6 @@
       "status": "hazir",
       "slides": 5,
       "caption": "5 airport codes. No Googling. ✈️\n\nComment your score before you swipe to the answers. 5/5 means you're ready for a TrivAir duel.\n\n#aviation #avgeek #airportcodes #aviationquiz #planespotting #pilotlife #trivair"
-    },
-    {
-      "id": "at2",
-      "brand": "aftertext",
-      "date": "2026-12-23",
-      "time": "21:13",
-      "status": "hazir",
-      "slides": 5,
-      "caption": "5 texts that sound fine but aren't. How many did you get this month? 🚩\n\nSave this for the next time someone says \"we should hang out sometime\".\n\nAfter Text scores the effort balance of any chat: link in bio.\n\n#redflags #texting #datingtips #relatable #situationship #aftertext"
     },
     {
       "id": "p3",
@@ -59,6 +59,15 @@
       "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
     },
     {
+      "id": "at2",
+      "brand": "aftertext",
+      "date": "2026-12-23",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "5 texts that sound fine but aren't. How many did you get this month? 🚩\n\nSave this for the next time someone says \"we should hang out sometime\".\n\nAfter Text scores the effort balance of any chat: link in bio.\n\n#redflags #texting #datingtips #relatable #situationship #aftertext"
+    },
+    {
       "id": "bn2",
       "brand": "betanatura",
       "date": "2026-12-24",
@@ -66,15 +75,6 @@
       "status": "hazir",
       "slides": 5,
       "caption": "No supplement replaces the basics. 💧🥗🚶\n\n5 small habits that make any wellness routine work. Which one are you starting this week?\n\nBetaNatura Berberine + Synbiotic: link in bio.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#wellnessroutine #healthyhabits #betanatura #guthealth #dailyroutine"
-    },
-    {
-      "id": "at3",
-      "brand": "aftertext",
-      "date": "2026-12-25",
-      "time": "21:13",
-      "status": "hazir",
-      "slides": 4,
-      "caption": "Merry Christmas from the After Text AI, which has already judged your holiday texts. 🎄\n\n\"u too\" after 13 hours is a choice.\n\nCheck your holiday chats (for entertainment, obviously): link in bio.\n\n#merrychristmas #texting #relatable #datingadvice #aftertext"
     },
     {
       "id": "p4",
@@ -85,6 +85,15 @@
       "slides": 5,
       "caption": "Standard phraseology is designed for routine operations. Language proficiency requirements exist for the moment something unusual happens, and that is exactly what the speaking test checks.\n\nA simple structure helps under pressure: describe the situation, explain the effect on the flight, then make a clear request.\n\n#ICAOEnglish #AviationEnglish #AirTrafficControl #PilotLife #Phraseology #PilotTraining #ATC",
       "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
+    },
+    {
+      "id": "at3",
+      "brand": "aftertext",
+      "date": "2026-12-25",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 4,
+      "caption": "Merry Christmas from the After Text AI, which has already judged your holiday texts. 🎄\n\n\"u too\" after 13 hours is a choice.\n\nCheck your holiday chats (for entertainment, obviously): link in bio.\n\n#merrychristmas #texting #relatable #datingadvice #aftertext"
     },
     {
       "id": "bn3",
@@ -124,6 +133,15 @@
       "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
     },
     {
+      "id": "at4",
+      "brand": "aftertext",
+      "date": "2026-12-28",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "\"wyd\" at 23:48 is not a question. It's a vibe check. 🌙\n\nWe ran a made-up late-night chat through After Text. Interest: 25%. Boredom: 90%.\n\nWhat's the latest \"wyd\" you've ever received? Comments 👇\n\nDecode your own chat: link in bio.\n\n#texting #wyd #datingadvice #situationship #relatable #aftertext"
+    },
+    {
       "id": "p6",
       "brand": "fluentair",
       "date": "2026-12-30",
@@ -132,6 +150,15 @@
       "slides": 5,
       "caption": "Which one would you choose? Answer in the comments before you swipe.\n\n#ICAOEnglish #AviationEnglish #ICAOLevel4 #PilotLife #AirTrafficControl #PilotTraining #AviationQuiz",
       "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
+    },
+    {
+      "id": "at5",
+      "brand": "aftertext",
+      "date": "2026-12-30",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 5,
+      "caption": "Enough red flags. Here are 5 texts that are actually good signs. 💚\n\nSend this to the friend who always asks you to read their chats.\n\nAfter Text scores the effort balance of any chat: link in bio.\n\n#greenflags #texting #datingtips #relatable #healthyrelationships #aftertext"
     },
     {
       "id": "bn5",
@@ -151,6 +178,15 @@
       "slides": 6,
       "caption": "Both answers are correct English. Only one of them shows the examiner what you can do.\n\nThe second answer explains the decision (\"rather than continue\"), adds detail and ends with a reflection. No rare vocabulary needed, just practice telling full stories out loud.\n\nTry the question yourself in a free mock exam. Link in bio.\n\n#ICAOEnglish #AviationEnglish #PilotLife #ICAOLevel4 #CadetPilot #FlightTraining #PilotTraining",
       "note": "19 Ara: Mac'e bagli ayri gorevlerden buraya tasindi"
+    },
+    {
+      "id": "at6",
+      "brand": "aftertext",
+      "date": "2027-01-01",
+      "time": "21:13",
+      "status": "hazir",
+      "slides": 4,
+      "caption": "Happy New Year! 🎆 Three texting resolutions for 2027.\n\nWhich one are you actually keeping? 1, 2 or 3 in the comments 👇\n\nStart the year with a verdict: link in bio.\n\n#newyear #newyearresolutions #texting #relatable #datingadvice #aftertext"
     },
     {
       "id": "bn6",

@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at4","slides":[
+ {"type":"hook","kicker":"Late night decoder","title":"\"wyd\" at 23:48\nWhat does it actually mean?","sub":"Another made-up chat. Another verdict."},
+ {"type":"chat","title":"The chat","messages":[["them","wyd"],["me","Just finished a movie! It was so good, have you seen it?"],["them","nah"],["them","bored lol"]],"caption":"Four words, zero questions back."},
+ {"type":"verdict","label":"The verdict","metrics":[["Interest","25%"],["Boredom","90%"]],"quote":"You're not the main character here. You're the late-night TV.","note":"A \"wyd\" with no follow-up question usually means they wanted company, not a conversation."},
+ {"type":"list","title":"What the AI noticed","items":[["Two letters to open","\"wyd\" needs you to do all the talking"],["Your question got skipped","\"nah\" closes the topic you offered"],["The real reason, said out loud","\"bored lol\" explains the timing"]]},
+ {"type":"cta","title":"Decode your own \"wyd\"","sub":"Paste the chat or upload a screenshot. Get the verdict in seconds.","button":"After Text · free"}
+]}
