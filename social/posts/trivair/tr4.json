@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr4","slides":[
+ {"type":"hook","kicker":"Squawk code quiz","title":"Four digits can tell ATC everything.","sub":"Every pilot learns these transponder codes. Do you know what each one means?"},
+ {"type":"quote","text":"7500 · 7600 · 7700\n1200 · 7000","sub":"Write your guesses in the comments, then swipe."},
+ {"type":"list","title":"The big three","items":[["7500","Unlawful interference (hijacking)"],["7600","Radio failure, lost communications"],["7700","General emergency"]]},
+ {"type":"list","title":"The everyday ones","start":4,"items":[["1200","VFR code in the US and Canada"],["7000","VFR code in most of Europe (ICAO)"]]},
+ {"type":"cta","title":"5/5? Take on a real opponent","sub":"Thousands of aviation questions. Challenge a friend or a random opponent.","button":"Play TrivAir · free"}
+]}

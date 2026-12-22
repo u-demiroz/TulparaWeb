@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr5","slides":[
+ {"type":"hook","kicker":"Runway numbers","title":"Why is it called Runway 27?","sub":"The number on the end of every runway is a compass heading. Can you read them?"},
+ {"type":"quote","text":"1. Runway 09 points which way?\n2. The other end of 09 is...?\n3. What do L, C and R mean?","sub":"Answer in the comments, then swipe."},
+ {"type":"list","title":"Answers","items":[["09 = East","Magnetic heading rounded to 10°, last zero dropped: 090°"],["27","Opposite ends always differ by 18"],["Left · Center · Right","Parallel runways, seen from the approach"]]},
+ {"type":"list","title":"Bonus","start":4,"items":[["Runways get renamed","Magnetic north drifts. When the heading moves to a new 10°, the numbers change"]]},
+ {"type":"cta","title":"Learn something new every day","sub":"Daily Aviation Challenge: 5 questions, a leaderboard and your streak.","button":"Play TrivAir · free"}
+]}

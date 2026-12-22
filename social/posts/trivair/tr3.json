@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr3","slides":[
+ {"type":"hook","kicker":"Radio spelling quiz","title":"Pilots don't say Alpha. They say Alfa.","sub":"The ICAO alphabet hides a few spellings and numbers on purpose. How many do you know?"},
+ {"type":"quote","text":"1. ICAO spelling of A?\n2. ICAO spelling of J?\n3. Radio word for 3?\n4. Radio word for 9?","sub":"Answer in the comments, then swipe."},
+ {"type":"list","title":"Answers","items":[["ALFA","With an F, so speakers of other languages say it right"],["JULIETT","Double T, so French speakers don't drop the last letter"]]},
+ {"type":"list","title":"Answers","start":3,"items":[["TREE","No TH sound, so nobody says \"sri\""],["NIN-ER","An extra syllable so it can't sound like German \"nein\""]]},
+ {"type":"cta","title":"Think you speak aviation?","sub":"Thousands of aviation questions. Challenge a friend or a random opponent.","button":"Play TrivAir · free"}
+]}
