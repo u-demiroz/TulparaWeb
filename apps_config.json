@@ -21,10 +21,10 @@
     "android_store_link": "https://play.google.com/store/apps/details?id=com.antigravity.aftertext",
     "active": true,
     "description": {
-      "tr": "Mesajlarınızı ve metinlerinizi akıllıca yönetin.",
-      "en": "Manage your messages and texts smartly.",
-      "ru": "Управляйте своими сообщениями и текстами с умом.",
-      "es": "Gestione sus mensajes y textos de forma inteligente."
+      "tr": "Sohbet ekran görüntüsünü yükle, yapay zekâ konuşmayı eğlenceli bir dille yorumlasın.",
+      "en": "Upload a chat screenshot and let AI give the conversation a fun, honest read.",
+      "ru": "Загрузите скриншот переписки, и ИИ с юмором разберёт разговор.",
+      "es": "Sube una captura de un chat y deja que la IA analice la conversación con humor."
     }
   },
   {
@@ -39,34 +39,6 @@
       "en": "A fun and educational experience for aviation enthusiasts.",
       "ru": "Увлекательный и познавательный опыт для любителей авиации.",
       "es": "Una experiencia divertida y educativa para los entusiastas de la aviación."
-    }
-  },
-  {
-    "app_id": "sonus_notes",
-    "name": "Sonus Notes",
-    "icon_url": "https://tulpara.com/icons/sonus_notes.png",
-    "ios_store_link": "https://apps.apple.com/tr/app/sonusnotes/id6764329742",
-    "android_store_link": "https://play.google.com/store/apps/details?id=com.ugurdemiroz.sonusnotes",
-    "active": false,
-    "description": {
-      "tr": "Sesli notlarınızı hızlıca kaydedin ve düzenli tutun.",
-      "en": "Quickly record your voice notes and keep them organized.",
-      "ru": "Быстро записывайте свои голосовые заметки и держите их в порядке.",
-      "es": "Graba rápidamente tus notas de voz y mantenlas organizadas."
-    }
-  },
-  {
-    "app_id": "roam",
-    "name": "Roam Map",
-    "icon_url": "https://tulpara.com/icons/roam.png",
-    "ios_store_link": "https://apps.apple.com/tr/app/roam-map/id6761302186",
-    "android_store_link": "https://play.google.com/store/apps/details?id=com.ugurdemiroz.roammap",
-    "active": false,
-    "description": {
-      "tr": "Seyahatlerinizi planlayın ve gizli kalmış noktaları haritalayın.",
-      "en": "Plan your travels and map out hidden spots.",
-      "ru": "Планируйте свои путешествия и отмечайте на карте скрытые места.",
-      "es": "Planifica tus viajes y mapea lugares ocultos."
     }
   },
   {
