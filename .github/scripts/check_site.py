@@ -70,9 +70,17 @@ def check_html(rel):
 
 check_config("apps_config.json")
 check_config("icons/apps_config.json")
-check_html("index.html")
+for page in ("index.html", "privacy.html", "terms.html"):
+    check_html(page)
+
+# The site must not load Google Fonts (privacy page promises no third-party font requests).
+for page in ("index.html", "privacy.html", "terms.html", "style.css"):
+    with open(os.path.join(ROOT, page), encoding="utf-8") as f:
+        text = f.read()
+        if "fonts.googleapis.com" in text or "fonts.gstatic.com" in text:
+            errors.append(f"{page}: loads Google Fonts; fonts are self-hosted in assets/fonts")
 
 if errors:
     print("\n".join(errors))
     sys.exit(1)
-print("OK: apps_config.json, icons/apps_config.json, index.html")
+print("OK: apps_config.json, icons/apps_config.json, index.html, privacy.html, terms.html")
