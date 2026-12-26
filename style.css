@@ -1,3 +1,22 @@
+/* Inter (variable), self-hosted: no request to Google Fonts. SIL OFL 1.1, see assets/fonts/OFL.txt */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(assets/fonts/inter-latin-ext-wght-normal.woff2) format('woff2-variations'), url(assets/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url(assets/fonts/inter-latin-wght-normal.woff2) format('woff2-variations'), url(assets/fonts/inter-latin-wght-normal.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
     --bg-color: #07090e;
     --text-primary: #ffffff;
@@ -14,7 +33,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     background-color: var(--bg-color);
     color: var(--text-primary);
     line-height: 1.5;
@@ -307,4 +326,69 @@ body::before {
 
 .site-footer a:hover {
     color: var(--accent);
+}
+
+.footer-legal {
+    margin-top: 6px;
+}
+
+/* Legal pages (privacy.html, terms.html) */
+.legal {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 32px;
+}
+
+.legal-back {
+    display: inline-block;
+    margin-bottom: 32px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.legal-back:hover {
+    color: var(--accent);
+}
+
+.legal h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.legal .legal-updated {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-bottom: 32px;
+}
+
+.legal h2 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 32px 0 10px;
+}
+
+.legal p,
+.legal li {
+    color: #c9d1d9;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.legal ul {
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.legal a {
+    color: var(--accent);
+}
+
+.legal .legal-summary {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-bottom: 8px;
 }
