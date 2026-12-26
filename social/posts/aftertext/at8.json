@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at8","slides":[
+ {"type":"hook","kicker":"Save this","title":"Dry texter\nor just busy?","sub":"4 ways to tell the difference."},
+ {"type":"list","title":"Just busy","items":[["Short replies, but they come back later","\"In class, tell you after!\" and then they actually do"],["They explain the gap","Not every time, but often enough"]]},
+ {"type":"list","title":"Dry texter","start":3,"items":[["Short replies, every single time","Even on a lazy Sunday afternoon"],["You always end up with the next question","They answer, but never ask anything back"]]},
+ {"type":"quote","text":"Busy people send short texts.\nUninterested people send short conversations.","sub":"After Text looks at the whole chat, not one reply."},
+ {"type":"cta","title":"Which one is yours?","sub":"Upload a screenshot and see the effort balance.","button":"Try After Text"}
+]}

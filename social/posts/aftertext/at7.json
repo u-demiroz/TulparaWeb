@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at7","slides":[
+ {"type":"hook","kicker":"The double text","title":"No reply for 6 hours.\nSend another one?","sub":"A made-up chat, judged by the AI."},
+ {"type":"chat","title":"The chat","messages":[["me","How was the job interview??"],["me","Also this dog video made me think of you 🐶"],["them","LMAO that's literally my dog"],["them","Interview went great btw!! Tell you everything tomorrow?"]],"caption":"One double text. Two replies. One plan."},
+ {"type":"verdict","label":"The verdict","metrics":[["Interest","80%"],["Double text","Yes"]],"quote":"You didn't chase. You gave them an easy way back in.","note":"A second text that adds something new isn't desperate. Ten texts asking why they didn't reply is a different story."},
+ {"type":"list","title":"What the AI noticed","items":[["Your first text asked about their day","It showed you remembered something that mattered to them"],["Your second text was light","No guilt, no \"hello??\""],["They answered both, then made a plan","That's effort coming back your way"]]},
+ {"type":"cta","title":"Should you double text?","sub":"Paste the chat. Let After Text judge before you hit send.","button":"After Text · free"}
+]}

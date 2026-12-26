@@ -1,0 +1,7 @@
+{"brand":"aftertext","id":"at9","slides":[
+ {"type":"hook","kicker":"Group chat edition","title":"\"down\"\nThe friend who is always in, never there.","sub":"A made-up group chat. A very real friend."},
+ {"type":"chat","title":"The group chat","messages":[["them","Bowling Saturday at 7?"],["me","I'm in! 🎳"],["them","down"],["them","wait what time again"]],"caption":"Saturday, 6:52 p.m.: \"guys something came up\""},
+ {"type":"verdict","label":"The verdict","metrics":[["Says yes","100%"],["Shows up","20%"]],"quote":"\"down\" is not an RSVP. It's a maybe wearing a yes costume.","note":"One-word yeses with no follow-up questions are the easiest to cancel later."},
+ {"type":"list","title":"What the AI noticed","items":[["One word to commit","No question, no excitement, no plan"],["They asked for the time again","Already in the message above"],["The 8-minute cancel","Right before the plan, every time"]]},
+ {"type":"cta","title":"Tag the friend who says \"down\"","sub":"Or paste the group chat and let After Text call it.","button":"After Text · free"}
+]}
