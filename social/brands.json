@@ -31,8 +31,8 @@
   "aerocomply": {
     "name": "Avirule",
     "priority": 2,
-    "status": "bekliyor",
-    "blocker": "Instagram hesabi yok; LinkedIn icin Tulpara Studio sirket sayfasi acilmali",
+    "status": "aktif",
+    "blocker": "Instagram hesabi yok (yalnizca LinkedIn)",
     "language": "en",
     "audience": "Kurumlarin ic denetcileri (Part-145, Part-CAMO, Part-ORO), kalite muduru",
     "channels": [
@@ -48,7 +48,15 @@
     },
     "logo": "aerocomply.png",
     "rules": "THY adi ve THY'ye ait dokuman kullanilmaz. Kurumsal, sakin ton.",
-    "rebrand": "20 Ara 2026: urun adi Avirule (eski Aero Comply), alan adi avirule.com; magaza adi 'Avirule: Audit Checklists'. Logo dosyasi (aerocomply.png) hala eski adi tasiyor; Avirule logosu gelince degistirilecek. Hedef kitle ic denetci, pilot degil."
+    "rebrand": "20 Ara 2026: urun adi Avirule (eski Aero Comply), alan adi avirule.com; magaza adi 'Avirule: Audit Checklists'. Logo dosyasi (aerocomply.png) hala eski adi tasiyor; Avirule logosu gelince degistirilecek. Hedef kitle ic denetci, pilot degil.",
+    "linkedin": {
+      "connection_id": "02380d79-5f23-84d7-879c-ce57e4ccafd5",
+      "company_id": "145644814",
+      "page": "Tulpara Studio",
+      "url": "https://www.linkedin.com/company/tulparastudio/"
+    },
+    "cadence": "LinkedIn haftada 1 (Sal 21:07 Istanbul)",
+    "linkedin_note": "27 Ara 2026: Tulpara Studio sirket sayfasi acildi (Ugur). Avirule gonderileri bu sayfadan paylasilir. Ugur'un kisisel profilinde ASLA paylasim yok."
   },
   "tabela101": {
     "name": "101 Tabela",

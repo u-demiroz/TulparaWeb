@@ -10,3 +10,11 @@ Her uygulamanın kendi hesabı var; içerik üretimi ve paylaşım tek yerden y�
 
 Öncelik sırası: BetaNatura, Aero Comply, After Text, FluentAir, TrivAir. 101 Tabela şimdilik arka planda.
 Günlük "Sosyal medya turu" görevi zamanı gelen gönderiyi yayınlar ve kuyrukta 7 günden az içerik kalan aktif markaya yeni içerik üretir.
+
+## LinkedIn (Avirule)
+
+27 Ara 2026'dan beri Avirule gönderileri LinkedIn'de **Tulpara Studio** şirket sayfasından paylaşılır (https://www.linkedin.com/company/tulparastudio/).
+- Kuyrukta `"channel": "linkedin"` olan gönderi Instagram'a değil, Zapier `linkedin_create_company_update` ile paylaşılır: connection 02380d79-5f23-84d7-879c-ce57e4ccafd5, `company_id` 145644814 (Tulpara Studio), `comment` = caption, `image` = `li_image` adresi (https://raw.githubusercontent.com/u-demiroz/TulparaWeb/social-assets/<li_image>), `image_type` = `post_media`, `allow_reserved_characters` = false.
+- LinkedIn tek görsel alır; `li_image`, karuselin ilk slaytının sayfa numarası ve "swipe" yazısı olmayan sürümüdür (`posts/aerocomply/<id>li.json`).
+- GüçlüF1 sayfasına ve Uğur'un kişisel profiline asla paylaşım yapılmaz.
+- Haftada 1 gönderi (Salı).
