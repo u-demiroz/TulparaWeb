@@ -392,3 +392,37 @@ body::before {
     padding: 16px 20px;
     margin-bottom: 8px;
 }
+
+/* Direct store buttons (tagged so installs from tulpara.com show up as a source in the store consoles) */
+.app-stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.store-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.store-btn:hover,
+.store-btn:focus-visible {
+    background: #fff;
+    color: #000;
+}
+
+@media (max-width: 800px) {
+    .app-languages,
+    .app-stores {
+        justify-content: center;
+    }
+}
