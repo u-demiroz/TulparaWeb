@@ -1,0 +1,63 @@
+{
+ "brand": "fluentair",
+ "id": "p8",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Speaking test tip",
+   "title": "Forgot the word? Don't stop. Describe it.",
+   "sub": "Long silences cost you Fluency. Paraphrasing keeps you talking and shows Vocabulary range."
+  },
+  {
+   "type": "chat",
+   "title": "Missing the word? Say what it does.",
+   "messages": [
+    [
+     "them",
+     "Forgot: \"de-icing\""
+    ],
+    [
+     "me",
+     "\"...they sprayed a fluid on the wings to remove the ice before we could depart.\""
+    ],
+    [
+     "them",
+     "Forgot: \"bird strike\""
+    ],
+    [
+     "me",
+     "\"...during the climb a bird hit the aircraft, near the left engine.\""
+    ]
+   ],
+   "caption": "Simple words, full meaning. The examiner understands you, and there is no long pause."
+  },
+  {
+   "type": "list",
+   "title": "Phrases that buy you time",
+   "items": [
+    [
+     "\"It's a kind of...\"",
+     "\"...a kind of fluid they use in winter.\""
+    ],
+    [
+     "\"It's used for...\"",
+     "\"...it's used for keeping the wings clean of ice.\""
+    ],
+    [
+     "\"What I mean is...\"",
+     "Rephrase the idea in simpler words"
+    ],
+    [
+     "\"Let me put it another way.\"",
+     "Reset without a long silence"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Practise paraphrasing out loud",
+   "sub": "Answer real test questions and get feedback on fluency and vocabulary.",
+   "button": "Try FluentAir · free"
+  }
+ ]
+}

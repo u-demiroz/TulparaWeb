@@ -1,0 +1,78 @@
+{
+ "brand": "fluentair",
+ "id": "p7",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "ICAO rating scale",
+   "title": "Your weakest skill sets your level.",
+   "sub": "Six criteria are scored. To hold Level 4, you need at least a 4 in every one of them."
+  },
+  {
+   "type": "list",
+   "title": "The six criteria",
+   "items": [
+    [
+     "Pronunciation",
+     "Stress, rhythm, intonation: is it easy to understand?"
+    ],
+    [
+     "Structure",
+     "Grammar and sentence patterns under pressure"
+    ],
+    [
+     "Vocabulary",
+     "Enough words to explain the unusual"
+    ],
+    [
+     "Fluency",
+     "Speaking at a natural pace without long pauses"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "The six criteria",
+   "start": 5,
+   "items": [
+    [
+     "Comprehension",
+     "Understanding the unexpected, not only routine calls"
+    ],
+    [
+     "Interactions",
+     "Responding fast, checking and clarifying"
+    ]
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "A 5 in vocabulary does not make up for a 3 in fluency.",
+   "sub": "Find your weakest criterion first, then train that one."
+  },
+  {
+   "type": "list",
+   "title": "How long it lasts (ICAO recommendation)",
+   "items": [
+    [
+     "Level 4 · Operational",
+     "Re-test at least every 3 years"
+    ],
+    [
+     "Level 5 · Extended",
+     "Re-test at least every 6 years"
+    ],
+    [
+     "Level 6 · Expert",
+     "No formal re-evaluation required"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Which criterion is your weakest?",
+   "sub": "A full mock exam scores all six, like the real test.",
+   "button": "Try FluentAir · free"
+  }
+ ]
+}

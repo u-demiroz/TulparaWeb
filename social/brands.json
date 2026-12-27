@@ -26,7 +26,8 @@
       "facebook_page_id": "1496726376863811"
     },
     "assets_2026": "Uğur'un Mac'i: Desktop/Beta Natura/2026 - Tasarım (A+ Mobile, A+ Premium, Listing Image). Kullanılabilir: drcaps-delayed-release-capsules, berberine-probiotic-ingredients-9in1, glp1-berberine-30-day-supply / cinnamon-ginger-30day / weight-loss-support-supplement (şişe), Transparent Formula (81),(82),(84),(87). Kullanma: başlığında GLP-1 SUPPORT, 'Healthy Blood Sugar', 'Balanced blood sugar', 'insulin sensitivity', 'Third-Party Lab Tested' (COA yok) ya da FDA logosu geçen görseller.",
-    "video": "Şimdilik video yok (20 Ara 2026, Uğur: üretilen deneme klipleri çok kötü bulundu). Sadece karusel/görsel."
+    "video": "Şimdilik video yok (20 Ara 2026, Uğur: üretilen deneme klipleri çok kötü bulundu). Sadece karusel/görsel.",
+    "learnings": "27 Ara (ilk hafta, 3 gonderi, ort. 1 begeni, 0 yorum): en iyi bn1 urun tanitimi (3 begeni, 2 slayt); bn2 aliskanlik listesi ve bn3 tarcin bilgisi 0. Sade urun gorseli > uzun egitici karusel; urun odakli kisa gonderilere agirlik ver."
   },
   "aerocomply": {
     "name": "Avirule",
@@ -95,7 +96,8 @@
       "accent2": "#8b3dff"
     },
     "logo": "aftertext.png",
-    "rules": "Gercek kisilere ait sohbet kullanilmaz, ornek sohbetler uydurma ve anonim. 13+ uygun icerik, kufur yok."
+    "rules": "Gercek kisilere ait sohbet kullanilmaz, ornek sohbetler uydurma ve anonim. 13+ uygun icerik, kufur yok.",
+    "learnings": "27 Ara (ilk hafta, 3 gonderi, 0 begeni, 0 yorum): hesap henuz takipcisiz; tek ornek sohbet/yorum isteyen formatlar etkilesim almadi. Ilk slayt daha kisa ve sasirtici olmali; yorum cagrisi yerine 'kaydet/arkadasina gonder' denenebilir."
   },
   "fluentair": {
     "name": "FluentAir",
@@ -129,7 +131,8 @@
       "page": "Tulpara Studio",
       "cadence": "haftada 1 (Persembe 21:07 Istanbul)"
     },
-    "linkedin_note": "27 Ara 2026 (Ugur): FluentAir da Tulpara Studio LinkedIn sayfasindan paylasilir, cunku LinkedIn'de pilot ve ATC cok. Ton profesyonel, emoji yok, 'link in bio' yok, link https://getfluentair.com. IG'de yayinlanan karuseller tek gorsel + tam metin olarak uyarlanir."
+    "linkedin_note": "27 Ara 2026 (Ugur): FluentAir da Tulpara Studio LinkedIn sayfasindan paylasilir, cunku LinkedIn'de pilot ve ATC cok. Ton profesyonel, emoji yok, 'link in bio' yok, link https://getfluentair.com. IG'de yayinlanan karuseller tek gorsel + tam metin olarak uyarlanir.",
+    "learnings": "27 Ara (ilk hafta, 3 gonderi, ort. 1,3 begeni, 0 yorum): en iyi p4 'frazeoloji yetmediginde' (2 begeni) - somut sinav yapisi/kalip veren gonderiler. Pratik, kaydedilebilir kaliplara devam (p7-p9 bu yonde)."
   },
   "trivair": {
     "name": "TrivAir",
@@ -151,6 +154,7 @@
       "accent2": "#ffb347"
     },
     "logo": "trivair.png",
-    "rules": "Havayolu logolari gorselde kullanilmaz; soru dogrulugu kaynakla kontrol edilir."
+    "rules": "Havayolu logolari gorselde kullanilmaz; soru dogrulugu kaynakla kontrol edilir.",
+    "learnings": "27 Ara (ilk hafta, 2 gonderi, ort. 1,5 begeni): en iyi tr1 havalimani kodu quiz (2 begeni). Quiz formati en iyi ortalama; boyle devam."
   }
 }

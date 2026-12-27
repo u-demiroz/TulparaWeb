@@ -1,0 +1,7 @@
+{"brand":"fluentair","id":"p9","slides":[
+ {"type":"hook","kicker":"Structure and fluency","title":"Short sentences are fine. Unconnected ones are not.","sub":"Linking words turn a list of facts into a story the examiner can score."},
+ {"type":"verdict","label":"Without linking words","quote":"We had a hydraulic problem. We returned. We landed. It was OK.","note":"Correct English, but four separate facts. No sequence, no reasons."},
+ {"type":"verdict","label":"With linking words","quote":"Shortly after take-off we had a hydraulic problem, so we decided to return. As a result, we landed with emergency services standing by. In the end, everything was fine.","note":"Same simple words. Now there is a sequence and a reason."},
+ {"type":"list","title":"Linking words to keep ready","items":[["Sequence","first · then · after that · finally"],["Reason and result","because · so · as a result"],["Contrast","however · although"],["Example","for example · such as"]]},
+ {"type":"cta","title":"Make every answer a story","sub":"Practise with an AI examiner and hear how your answers are scored.","button":"Try FluentAir · free"}
+]}
