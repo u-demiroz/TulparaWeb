@@ -80,6 +80,17 @@ for page in ("index.html", "privacy.html", "terms.html", "style.css"):
         if "fonts.googleapis.com" in text or "fonts.gstatic.com" in text:
             errors.append(f"{page}: loads Google Fonts; fonts are self-hosted in assets/fonts")
 
+# Store buttons on index.html carry a campaign tag so installs from tulpara.com
+# are attributed in App Store Connect / Play Console.
+with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
+    index_html = f.read()
+for url in re.findall(r'href="(https://apps\.apple\.com/[^"]+)"', index_html):
+    if "ct=tulpara_web" not in url:
+        errors.append(f"index.html: App Store link without ct=tulpara_web: {url}")
+for url in re.findall(r'href="(https://play\.google\.com/[^"]+)"', index_html):
+    if "referrer=utm_source%3Dtulpara_web" not in url:
+        errors.append(f"index.html: Google Play link without referrer=utm_source%3Dtulpara_web: {url}")
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)
