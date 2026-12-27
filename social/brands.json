@@ -118,7 +118,18 @@
       "accent2": "#18c3b0"
     },
     "logo": "fluentair.png",
-    "rules": "Yalnizca Ingilizce. IELTS/Cambridge kitaplarindan icerik alinmaz."
+    "rules": "Yalnizca Ingilizce. IELTS/Cambridge kitaplarindan icerik alinmaz.",
+    "channels": [
+      "instagram",
+      "linkedin"
+    ],
+    "linkedin": {
+      "connection_id": "02380d79-5f23-84d7-879c-ce57e4ccafd5",
+      "company_id": "145644814",
+      "page": "Tulpara Studio",
+      "cadence": "haftada 1 (Persembe 21:07 Istanbul)"
+    },
+    "linkedin_note": "27 Ara 2026 (Ugur): FluentAir da Tulpara Studio LinkedIn sayfasindan paylasilir, cunku LinkedIn'de pilot ve ATC cok. Ton profesyonel, emoji yok, 'link in bio' yok, link https://getfluentair.com. IG'de yayinlanan karuseller tek gorsel + tam metin olarak uyarlanir."
   },
   "trivair": {
     "name": "TrivAir",
