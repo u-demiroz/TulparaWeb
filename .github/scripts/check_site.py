@@ -91,6 +91,48 @@ for url in re.findall(r'href="(https://play\.google\.com/[^"]+)"', index_html):
     if "referrer=utm_source%3Dtulpara_web" not in url:
         errors.append(f"index.html: Google Play link without referrer=utm_source%3Dtulpara_web: {url}")
 
+# JSON-LD (structured data for search engines) must parse and stay in sync with
+# the cards: every app store link on a card has a MobileApplication entry and
+# every entry points at a store app that has a card.
+ld_blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', index_html, re.S)
+if len(ld_blocks) != 1:
+    errors.append(f"index.html: expected exactly one JSON-LD block, found {len(ld_blocks)}")
+else:
+    try:
+        ld = json.loads(ld_blocks[0])
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"index.html: JSON-LD is not valid JSON ({e})")
+        ld = {}
+    ld_store = set()
+    for node in ld.get("@graph", []):
+        if node.get("@type") != "MobileApplication":
+            continue
+        for key in ("name", "url", "operatingSystem", "applicationCategory", "sameAs"):
+            if not node.get(key):
+                errors.append(f"index.html JSON-LD: '{node.get('name')}' missing '{key}'")
+        if "aggregateRating" in node or "review" in node:
+            errors.append(f"index.html JSON-LD: '{node.get('name')}' must not carry ratings/reviews (not sourced)")
+        for url in node.get("sameAs", []):
+            m = re.search(r"apps\.apple\.com/app/(id\d+)|details\?id=([\w.]+)", url)
+            if m:
+                ld_store.add(m.group(1) or m.group(2))
+    card_store = set()
+    for url in re.findall(r'href="(https://(?:apps\.apple|play\.google)\.com/[^"]+)"', index_html):
+        m = re.search(r"apps\.apple\.com/app/(id\d+)|details\?id=([\w.]+)", url)
+        if m:
+            card_store.add(m.group(1) or m.group(2))
+    for missing in sorted(card_store - ld_store):
+        errors.append(f"index.html: store app '{missing}' has a card but no JSON-LD entry")
+    for extra in sorted(ld_store - card_store):
+        errors.append(f"index.html: JSON-LD lists store app '{extra}' that has no card button")
+
+# Links opening a new tab must not hand window.opener to the target site.
+for page in ("index.html", "privacy.html", "terms.html"):
+    with open(os.path.join(ROOT, page), encoding="utf-8") as f:
+        for tag in re.findall(r"<a\b[^>]*>", f.read()):
+            if 'target="_blank"' in tag and "noopener" not in tag:
+                errors.append(f"{page}: target=_blank link without rel=noopener: {tag[:80]}")
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)
