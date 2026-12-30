@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr7","slides":[
+ {"type":"hook","kicker":"METAR decode quiz","title":"Pilots read the weather in code.","sub":"A METAR is the airport weather report. Can you decode these abbreviations?"},
+ {"type":"quote","text":"1. CAVOK\n2. BKN\n3. OVC\n4. BR\n5. TS","sub":"Answer in the comments, then swipe."},
+ {"type":"list","title":"Answers","items":[["CAVOK","Visibility 10 km+, no cloud below 5,000 ft (or MSA), no CB, no significant weather"],["BKN","Broken cloud: 5 to 7 oktas (eighths of the sky)"],["OVC","Overcast: 8 oktas, the whole sky covered"]]},
+ {"type":"list","title":"Answers","start":4,"items":[["BR","Mist (from the French \"brume\")"],["TS","Thunderstorm"]]},
+ {"type":"cta","title":"Learn something new every day","sub":"Daily Aviation Challenge: 5 questions, a leaderboard and your streak.","button":"Play TrivAir · free"}
+]}

@@ -1,0 +1,7 @@
+{"brand":"trivair","id":"tr6","slides":[
+ {"type":"hook","kicker":"Registration quiz","title":"The first letters on a plane tell you its country.","sub":"Every civil aircraft carries a nationality mark. Can you name the country behind each one?"},
+ {"type":"quote","text":"1. N\n2. G\n3. D\n4. JA\n5. VH\n6. TC","sub":"Comment your score out of 6, then swipe."},
+ {"type":"list","title":"Answers","items":[["N","United States"],["G","United Kingdom"],["D","Germany"]]},
+ {"type":"list","title":"Answers","start":4,"items":[["JA","Japan"],["VH","Australia"],["TC","Türkiye"]]},
+ {"type":"cta","title":"6/6? Take on a real opponent","sub":"Thousands of aviation questions. Challenge a friend or a random opponent.","button":"Play TrivAir · free"}
+]}
