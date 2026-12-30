@@ -242,6 +242,58 @@
       "not": "LinkedIn: Tulpara Studio sayfasi, tek gorsel (li_image); IG'deki p3 gonderisinin uyarlamasi."
     },
     {
+      "id": "bnny",
+      "brand": "betanatura",
+      "date": "2026-12-31",
+      "time": "21:07",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Happy New Year from BetaNatura! 🎉\n\nThank you for being with us in 2026. Here's to small, steady habits in 2027.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#happynewyear #newyear2027 #betanatura",
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+    },
+    {
+      "id": "atny",
+      "brand": "aftertext",
+      "date": "2026-12-31",
+      "time": "21:07",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Happy New Year from After Text! 🎆\n\nMay your 2027 be full of quick replies, clear plans and zero 2 a.m. \"k\" texts.\n\nSend this to the friend who needs it most. 💬\n\n#happynewyear #newyear2027 #texting #aftertext",
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+    },
+    {
+      "id": "pny",
+      "brand": "fluentair",
+      "date": "2026-12-31",
+      "time": "21:07",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Happy New Year from FluentAir! ✈️\n\nThank you to every pilot and controller who practiced with us in 2026. Wishing you clear skies and clear readbacks in 2027.\n\n#happynewyear #newyear2027 #pilots #atc #aviationenglish #fluentair",
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+    },
+    {
+      "id": "trny",
+      "brand": "trivair",
+      "date": "2026-12-31",
+      "time": "21:07",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Happy New Year from TrivAir! 🎉✈️\n\nClear skies, smooth landings and plenty of new trivia in 2027. Thanks for playing with us this year.\n\n#happynewyear #newyear2027 #aviation #avgeek #trivair",
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+    },
+    {
+      "id": "tsny",
+      "brand": "tulpara",
+      "channel": "linkedin",
+      "date": "2026-12-31",
+      "time": "21:07",
+      "status": "hazir",
+      "slides": 1,
+      "caption": "Happy New Year from Tulpara Studio.\n\nThank you to everyone who used our apps in 2026: internal auditors building checklists with Avirule, pilots and controllers preparing for ICAO English with FluentAir, aviation fans playing TrivAir and everyone decoding their chats with After Text.\n\nWe wish you a safe and successful 2027.\n\n#HappyNewYear #Aviation #TulparaStudio",
+      "li_image": "tulpara/ig/tsny/tsny-1.jpg",
+      "not": "LinkedIn: Tulpara Studio sayfasi, tek gorsel (li_image). Yeni yil kutlamasi, tum uygulamalar adina (Ugur istegi, 30 Ara)."
+    },
+    {
       "id": "p2",
       "brand": "fluentair",
       "date": "2027-01-01",

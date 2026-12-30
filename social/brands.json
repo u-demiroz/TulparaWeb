@@ -156,5 +156,21 @@
     "logo": "trivair.png",
     "rules": "Havayolu logolari gorselde kullanilmaz; soru dogrulugu kaynakla kontrol edilir.",
     "learnings": "27 Ara (ilk hafta, 2 gonderi, ort. 1,5 begeni): en iyi tr1 havalimani kodu quiz (2 begeni). Quiz formati en iyi ortalama; boyle devam."
+  },
+  "tulpara": {
+    "name": "Tulpara Studio",
+    "priority": 99,
+    "status": "kurumsal",
+    "language": "en",
+    "note": "Yalnizca LinkedIn'de stüdyo adina kurumsal gonderiler (or. yeni yil). Icerik uretme turunda secilmez; kuyrukta 'channel': 'linkedin' ile gelir. Gorsel: sitedeki tulpar-hero.jpg uzerine metin.",
+    "channels": [
+      "linkedin"
+    ],
+    "linkedin": {
+      "connection_id": "02380d79-5f23-84d7-879c-ce57e4ccafd5",
+      "company_id": "145644814",
+      "page": "Tulpara Studio",
+      "url": "https://www.linkedin.com/company/tulparastudio/"
+    }
   }
 }
