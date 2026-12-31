@@ -9,7 +9,12 @@ Her uygulamanın kendi hesabı var; içerik üretimi ve paylaşım tek yerden y�
 - Görseller: `<marka>/ig/<id>/<id>-<n>.jpg` (Instagram bu adreslerden çeker).
 
 Öncelik sırası: BetaNatura, Aero Comply, After Text, FluentAir, TrivAir. 101 Tabela şimdilik arka planda.
-Günlük "Sosyal medya turu" görevi zamanı gelen gönderiyi yayınlar ve kuyrukta 7 günden az içerik kalan aktif markaya yeni içerik üretir.
+Her markanın kendi günlük görevi vardır (31 Ara 2026'dan beri); bir görev yalnızca kendi markasını paylaşır ve kuyrukta 7 günden az içerik kalınca yalnızca kendi markasına içerik üretir.
+
+## Mükerrer paylaşımı önleme
+Paylaşım yalnızca `social/kuyruk.py` ile yapılır: `liste` → `sahiplen` → paylaş → `yayinda` (ya da `hata`). `sahiplen` komutu "TAMAM" demeden paylaşım yapılmaz.
+Kuyrukta `yayinlaniyor` ya da `hata` görünen gönderi önce hesabın son gönderilerinde aranır; oradaysa yalnızca `yayinda` kaydı yazılır.
+Yayın geçmişi `social/gecmis.jsonl` dosyasındadır, yalnızca sona eklenir.
 
 ## LinkedIn (Avirule ve FluentAir)
 

@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Paylasim kuyrugu. Gunluk 'Sosyal medya turu' gorevi, zamani gelmis ve durumu 'hazir' olan gonderiyi yayinlar, durumu 'yayinda' yapar ve yayin_id yazar. Saatler Istanbul saatidir. 'bekliyor' = hesap bagli degil, yayinlanmaz.",
+  "_aciklama": "Paylaşım kuyruğu. Her markanın kendi günlük 'Sosyal medya' görevi vardır; paylaşım yalnızca social/kuyruk.py ile sahiplenilerek yapılır (hazir → yayinlaniyor → yayinda ya da hata). Saatler İstanbul saatidir. 'bekliyor' = hesap bağlı değil, yayınlanmaz.",
   "posts": [
     {
       "id": "bn1",
