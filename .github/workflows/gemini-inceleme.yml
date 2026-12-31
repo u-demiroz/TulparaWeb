@@ -1,7 +1,7 @@
-name: Gemini inceleme
+name: AI inceleme
 
-# PR'daki kod değişikliğini Gemini'ye inceletir, sonucu PR'a tek bir Türkçe yorum olarak yazar.
-# GEMINI_API_KEY sırrı yoksa hiçbir şey yapmadan yeşil biter.
+# PR'daki kod değişikliğini .github/ai/saglayicilar.json'daki izinli sağlayıcıya inceletir (varsayılan Gemini),
+# sonucu PR'a tek bir Türkçe yorum olarak yazar. Hiçbir sağlayıcının anahtarı yoksa yeşil biter.
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
@@ -30,10 +30,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Gemini incelemesi
+      - name: AI incelemesi
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENAI_REVIEW_API_KEY: ${{ secrets.OPENAI_REVIEW_API_KEY }}
+          ANTHROPIC_REVIEW_API_KEY: ${{ secrets.ANTHROPIC_REVIEW_API_KEY }}
+          XAI_REVIEW_API_KEY: ${{ secrets.XAI_REVIEW_API_KEY }}
+          DEEPSEEK_REVIEW_API_KEY: ${{ secrets.DEEPSEEK_REVIEW_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR: ${{ github.event.pull_request.number || inputs.pr }}
         run: python3 .github/scripts/gemini_inceleme.py

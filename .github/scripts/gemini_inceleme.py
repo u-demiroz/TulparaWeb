@@ -1,9 +1,13 @@
-"""PR değişikliğini Gemini'ye inceletir ve sonucu PR'a yazar. Yalnızca standart kütüphane kullanır.
+"""PR değişikliğini kayıtlı AI sağlayıcısına inceletir ve sonucu PR'a yazar. Yalnızca standart kütüphane kullanır.
 
-Hata durumunda iş kırmızıya düşmez: PR'a `gemini:hata` etiketi konur, sonraki push yeniden dener.
+Sağlayıcılar `.github/ai/saglayicilar.json` dosyasındadır. Yalnızca izinli, yetenekleri yeten ve anahtarı tanımlı
+olanlar sırayla denenir. `gemini:*` etiketleri ve yorum işareti, diğer görevler onları okuduğu için sağlayıcıdan
+bağımsız olarak aynı kalır; yorumun başlığında gerçek sağlayıcı yazar.
+Hata durumunda iş kırmızıya düşmez: PR'a `gemini:hata` etiketi ve neden yazılır, sonraki push yeniden dener.
 """
 import json
 import os
+import pathlib
 import re
 import sys
 import time
@@ -11,6 +15,8 @@ import urllib.error
 import urllib.request
 
 ISARET = "<!-- gemini-inceleme -->"
+HATA_ISARET = "<!-- gemini-hata -->"
+KAYIT = pathlib.Path(__file__).resolve().parents[1] / "ai/saglayicilar.json"
 ETIKETLER = {
     "gemini:bulgu-var": "d93f0b",
     "gemini:temiz": "0e8a16",
@@ -58,7 +64,6 @@ SEMA = {
     "required": ["ozet", "bulgular"],
 }
 GH = os.environ.get("GITHUB_API_URL", "https://api.github.com")
-GEM = os.environ.get("GEMINI_API_BASE", "https://generativelanguage.googleapis.com/v1beta")
 BEKLE = float(os.environ.get("BEKLEME_CARPANI", "1"))
 
 
@@ -120,30 +125,123 @@ def diff_topla(dosyalar):
     return "\n".join(parcalar), atlanan
 
 
-def incele(baslik, diff):
-    govde = {
-        "systemInstruction": {"parts": [{"text": TALIMAT}]},
-        "contents": [{"role": "user", "parts": [{"text": f"PR: {baslik}\n\n{diff}"}]}],
-        "generationConfig": {
-            "temperature": 0.1,
-            "responseMimeType": "application/json",
-            "responseJsonSchema": SEMA,
+class Uygunsuz(Exception):
+    """Sağlayıcı cevap verdi ama sonuç kullanılamıyor."""
+
+
+def gemini(sag, model, anahtar, kullanici):
+    y = istek(
+        f"{sag['taban_url']}/models/{model}:generateContent",
+        {"x-goog-api-key": anahtar, "Content-Type": "application/json"},
+        {
+            "systemInstruction": {"parts": [{"text": TALIMAT}]},
+            "contents": [{"role": "user", "parts": [{"text": kullanici}]}],
+            "generationConfig": {
+                "temperature": 0.1,
+                "responseMimeType": "application/json",
+                "responseJsonSchema": SEMA,
+            },
         },
-    }
-    basliklar = {"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"}
-    modeller = [os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash", "gemini-flash-latest"]
-    for i, model in enumerate(modeller):
-        try:
-            y = istek(f"{GEM}/models/{model}:generateContent", basliklar, govde)
-            break
-        except urllib.error.HTTPError as e:
-            if e.code != 404 or i == len(modeller) - 1:
-                raise
-            print(f"{model} bulunamadı, yedek modele geçiliyor")
+    )
+    k = y.get("usageMetadata", {})
     metin = "".join(p.get("text", "") for p in y["candidates"][0]["content"]["parts"] if not p.get("thought"))
-    sonuc = json.loads(metin)
-    sonuc["bulgular"] = sorted(sonuc.get("bulgular", []), key=lambda b: ONEM.get(b.get("onem"), 9))
-    return model, sonuc
+    return metin, k.get("promptTokenCount", 0), k.get("candidatesTokenCount", 0) + k.get("thoughtsTokenCount", 0)
+
+
+SEMA_METNI = "\nYalnızca şu şemaya uyan JSON döndür:\n" + json.dumps(SEMA, ensure_ascii=False)
+
+
+def openai_uyumlu(sag, model, anahtar, kullanici):
+    y = istek(
+        f"{sag['taban_url']}/chat/completions",
+        {"Authorization": f"Bearer {anahtar}", "Content-Type": "application/json"},
+        {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": TALIMAT + SEMA_METNI},
+                {"role": "user", "content": kullanici},
+            ],
+            "response_format": {"type": "json_object"},
+        },
+    )
+    k = y.get("usage", {})
+    return y["choices"][0]["message"]["content"], k.get("prompt_tokens", 0), k.get("completion_tokens", 0)
+
+
+def anthropic(sag, model, anahtar, kullanici):
+    y = istek(
+        f"{sag['taban_url']}/messages",
+        {"x-api-key": anahtar, "anthropic-version": "2023-06-01", "Content-Type": "application/json"},
+        {
+            "model": model,
+            "max_tokens": 8000,
+            "system": TALIMAT + SEMA_METNI,
+            "messages": [{"role": "user", "content": kullanici}],
+        },
+    )
+    k = y.get("usage", {})
+    metin = "".join(p.get("text", "") for p in y["content"] if p.get("type") == "text")
+    return metin, k.get("input_tokens", 0), k.get("output_tokens", 0)
+
+
+ADAPTORLER = {"gemini": gemini, "openai-uyumlu": openai_uyumlu, "anthropic": anthropic}
+
+
+def adaylar():
+    kayit = json.loads(KAYIT.read_text(encoding="utf-8"))
+    rol = kayit["roller"]["pr-inceleme"]
+    for ad in rol["sira"]:
+        s = kayit["saglayicilar"].get(ad)
+        if not s or not s.get("izinli") or not set(rol["gerekli_yetenekler"]) <= set(s["yetenekler"]):
+            continue
+        if s["tur"] in ADAPTORLER and s["modeller"] and os.environ.get(s["sir"]):
+            yield s
+
+
+def coz(metin):
+    m = re.search(r"\{.*\}", metin, re.S)
+    try:
+        sonuc = json.loads(m.group(0)) if m else None
+    except ValueError:
+        sonuc = None
+    if not isinstance(sonuc, dict) or not isinstance(sonuc.get("bulgular"), list):
+        raise Uygunsuz("cevap beklenen biçimde değil")
+    zorunlu = ("dosya", "onem", "baslik", "aciklama", "oneri")
+    if not all(isinstance(b, dict) and all(z in b for z in zorunlu) for b in sonuc["bulgular"]):
+        raise Uygunsuz("bulgu alanları eksik")
+    sonuc["bulgular"].sort(key=lambda b: ONEM.get(b["onem"], 9))
+    return sonuc
+
+
+def incele(saglayicilar, baslik, diff):
+    son = None
+    for sag in saglayicilar:
+        for model in sag["modeller"]:
+            bas = time.time()
+            try:
+                metin, girdi, cikti = ADAPTORLER[sag["tur"]](sag, model, os.environ[sag["sir"]], f"PR: {baslik}\n\n{diff}")
+                sonuc = coz(metin)
+            except Exception as e:
+                son = e
+                print(f"{sag['ad']} / {model} olmadı: {neden(e)}")
+                if isinstance(e, urllib.error.HTTPError) and e.code == 404:
+                    continue  # model kalkmış: aynı sağlayıcının sıradaki modeli
+                break  # sıradaki izinli sağlayıcı
+            f = sag.get("fiyat") or {}
+            tutar = None
+            if f.get("girdi") is not None and f.get("cikti") is not None:
+                tutar = round((girdi * f["girdi"] + cikti * f["cikti"]) / 1e6, 5)
+            return sonuc, {
+                "saglayici": sag["ad"], "model": model, "girdi": girdi, "cikti": cikti,
+                "sure_sn": round(time.time() - bas, 1), "usd": tutar,
+            }
+    raise son
+
+
+def neden(e):
+    if isinstance(e, urllib.error.HTTPError):
+        return f"HTTP {e.code}"
+    return str(e) if isinstance(e, Uygunsuz) else type(e).__name__
 
 
 def temizle(metin):
@@ -151,9 +249,10 @@ def temizle(metin):
     return SIR.sub("[GIZLI DEGER]", str(metin)).replace("<!--", "").replace("-->", "").replace("@", "@\u200b")
 
 
-def yorum_yaz(model, sha, sonuc, atlanan):
+def yorum_yaz(kullanim, sha, sonuc, atlanan):
     b = sonuc["bulgular"]
-    satirlar = [ISARET, f"### Gemini incelemesi: {len(b)} bulgu" if b else "### Gemini incelemesi: sorun bulunmadı", ""]
+    baslik = f"{len(b)} bulgu" if b else "sorun bulunmadı"
+    satirlar = [ISARET, f"### {kullanim['saglayici']} incelemesi: {baslik}", ""]
     satirlar.append(temizle(sonuc.get("ozet", "")))
     for i, x in enumerate(b, 1):
         yer = f"{x['dosya']}:{x['satir']}" if x.get("satir") else x["dosya"]
@@ -167,8 +266,21 @@ def yorum_yaz(model, sha, sonuc, atlanan):
         ]
     if atlanan:
         satirlar += ["", f"Boyut sınırı nedeniyle incelenmeyen dosya: {len(atlanan)}."]
-    satirlar += ["", f"<sub>Commit {sha[:7]} · {model}</sub>"]
-    return "\n".join(satirlar)[:60_000]
+    k = kullanim
+    tutar = "" if k["usd"] is None else f" · {k['usd']} $"
+    alt = f"<sub>Commit {sha[:7]} · {k['model']} · {k['girdi']}+{k['cikti']} token · {k['sure_sn']} sn{tutar}</sub>"
+    return "\n".join(satirlar)[:59_000] + f"\n\n{alt}\n<!-- kullanim {json.dumps(k, ensure_ascii=False)} -->"
+
+
+def yorumla(pr, isaret, metin):
+    eski = [
+        y for y in hepsi(f"/issues/{pr}/comments")
+        if y["body"].startswith(isaret) and y["user"]["login"] == "github-actions[bot]"
+    ]
+    if eski:
+        gh(f"/issues/comments/{eski[-1]['id']}", {"body": metin}, "PATCH")
+    else:
+        gh(f"/issues/{pr}/comments", {"body": metin}, "POST")
 
 
 def etiketle(pr, etiket):
@@ -189,8 +301,9 @@ def etiketle(pr, etiket):
 
 
 def ana():
-    if not os.environ.get("GEMINI_API_KEY"):
-        print("::notice::GEMINI_API_KEY tanımlı değil, inceleme atlandı.")
+    saglayicilar = list(adaylar())
+    if not saglayicilar:
+        print("::notice::İzinli ve anahtarı tanımlı AI sağlayıcısı yok, inceleme atlandı.")
         return
     pr = int(os.environ["PR"])
     try:
@@ -199,25 +312,17 @@ def ana():
         if not diff:
             print("İncelenecek kod değişikliği yok.")
             return
-        model, sonuc = incele(bilgi["title"], diff)
-        metin = yorum_yaz(model, bilgi["head"]["sha"], sonuc, atlanan)
-        eski = [
-            y for y in hepsi(f"/issues/{pr}/comments")
-            if y["body"].startswith(ISARET) and y["user"]["login"] == "github-actions[bot]"
-        ]
-        if eski:
-            gh(f"/issues/comments/{eski[-1]['id']}", {"body": metin}, "PATCH")
-        else:
-            gh(f"/issues/{pr}/comments", {"body": metin}, "POST")
+        sonuc, kullanim = incele(saglayicilar, bilgi["title"], diff)
+        yorumla(pr, ISARET, yorum_yaz(kullanim, bilgi["head"]["sha"], sonuc, atlanan))
         etiketle(pr, "gemini:bulgu-var" if sonuc["bulgular"] else "gemini:temiz")
-        print(f"Tamam: {len(sonuc['bulgular'])} bulgu.")
+        print(f"Tamam: {len(sonuc['bulgular'])} bulgu. {json.dumps(kullanim, ensure_ascii=False)}")
     except Exception as e:  # inceleme, PR'ın CI'ını kırmızıya düşürmemeli
-        ayrinti = f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else type(e).__name__
-        print(f"::warning::Gemini incelemesi yapılamadı: {ayrinti}")
+        print(f"::warning::AI incelemesi yapılamadı: {neden(e)}")
         try:
             etiketle(pr, "gemini:hata")
+            yorumla(pr, HATA_ISARET, f"{HATA_ISARET}\nAI incelemesi bu commit'te yapılamadı ({neden(e)}). Sonraki push'ta yeniden denenecek.")
         except Exception:
-            print("::warning::Hata etiketi de konamadı.")
+            print("::warning::Hata kaydı da yazılamadı.")
 
 
 if __name__ == "__main__":
