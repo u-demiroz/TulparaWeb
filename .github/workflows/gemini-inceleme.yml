@@ -1,0 +1,39 @@
+name: AI inceleme
+
+# Merkezi AI sistem dizininden üretilir; elle değiştirme.
+# PR'daki kod değişikliğini izinli AI sağlayıcısına inceletir (şu an Gemini),
+# sonucu PR'a tek bir Türkçe yorum olarak yazar. Hiçbir sağlayıcının anahtarı yoksa yeşil biter.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: 'PR numarası'
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: gemini-inceleme-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  incele:
+    # Fork'tan gelen PR'lara sır verilmez.
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: AI incelemesi
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number || inputs.pr }}
+        run: python3 .github/scripts/gemini_inceleme.py
