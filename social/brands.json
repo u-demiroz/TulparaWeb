@@ -131,7 +131,7 @@
       "page": "Tulpara Studio",
       "cadence": "haftada 1 (Persembe 21:07 Istanbul)"
     },
-    "linkedin_note": "27 Ara 2026 (Ugur): FluentAir da Tulpara Studio LinkedIn sayfasindan paylasilir, cunku LinkedIn'de pilot ve ATC cok. Ton profesyonel, emoji yok, 'link in bio' yok, link https://getfluentair.com. IG'de yayinlanan karuseller tek gorsel + tam metin olarak uyarlanir.",
+    "linkedin_note": "27 Ara 2026 (Ugur): FluentAir da Tulpara Studio LinkedIn sayfasindan paylasilir, cunku LinkedIn'de pilot ve ATC cok. Ton profesyonel, emoji yok, 'link in bio' yok, link https://getfluentair.com. IG'de yayinlanan karuseller tek gorsel + tam metin olarak uyarlanir. Dogrulama (31 Ara): Zapier 'Could not find entity' hatasi verse de gonderi cikmis olabilir; yeniden paylasmadan once linkedin_make_api_get_request ile https://api.linkedin.com/rest/posts?author=urn%3Ali%3Aorganization%3A145644814&q=author&count=5&sortBy=LAST_MODIFIED oku (header yalnizca LinkedIn-Version: 202609).",
     "learnings": "27 Ara (ilk hafta, 3 gonderi, ort. 1,3 begeni, 0 yorum): en iyi p4 'frazeoloji yetmediginde' (2 begeni) - somut sinav yapisi/kalip veren gonderiler. Pratik, kaydedilebilir kaliplara devam (p7-p9 bu yonde)."
   },
   "trivair": {
