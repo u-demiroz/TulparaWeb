@@ -256,10 +256,12 @@
       "brand": "betanatura",
       "date": "2026-12-31",
       "time": "21:07",
-      "status": "hazir",
+      "status": "yayinlaniyor",
       "slides": 1,
       "caption": "Happy New Year from BetaNatura! 🎉\n\nThank you for being with us in 2026. Here's to small, steady habits in 2027.\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#happynewyear #newyear2027 #betanatura",
-      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara).",
+      "deneme": 1,
+      "sahiplenme": "2026-12-31T21:10:19+03:00"
     },
     {
       "id": "atny",
