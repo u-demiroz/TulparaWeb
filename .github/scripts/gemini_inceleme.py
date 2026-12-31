@@ -1,13 +1,12 @@
 """PR değişikliğini kayıtlı AI sağlayıcısına inceletir ve sonucu PR'a yazar. Yalnızca standart kütüphane kullanır.
 
-Sağlayıcılar `.github/ai/saglayicilar.json` dosyasındadır. Yalnızca izinli, yetenekleri yeten ve anahtarı tanımlı
-olanlar sırayla denenir. `gemini:*` etiketleri ve yorum işareti, diğer görevler onları okuduğu için sağlayıcıdan
+Merkezi AI sistem dizininden üretilir; elle değiştirme. Yalnızca orada izinli, yetenekleri yeten ve burada anahtarı
+tanımlı sağlayıcılar sırayla denenir. `gemini:*` etiketleri ve yorum işareti, diğer görevler onları okuduğu için sağlayıcıdan
 bağımsız olarak aynı kalır; yorumun başlığında gerçek sağlayıcı yazar.
 Hata durumunda iş kırmızıya düşmez: PR'a `gemini:hata` etiketi ve neden yazılır, sonraki push yeniden dener.
 """
 import json
 import os
-import pathlib
 import re
 import sys
 import time
@@ -16,7 +15,13 @@ import urllib.request
 
 ISARET = "<!-- gemini-inceleme -->"
 HATA_ISARET = "<!-- gemini-hata -->"
-KAYIT = pathlib.Path(__file__).resolve().parents[1] / "ai/saglayicilar.json"
+# Üretilen sürüm: 946d5c4285
+SAGLAYICILAR = [{'ad': 'Gemini',
+  'tur': 'gemini',
+  'taban_url': 'https://generativelanguage.googleapis.com/v1beta',
+  'sir': 'GEMINI_API_KEY',
+  'modeller': ['gemini-3.8-flash', 'gemini-flash-latest'],
+  'fiyat': {'girdi': None, 'cikti': None}}]
 ETIKETLER = {
     "gemini:bulgu-var": "d93f0b",
     "gemini:temiz": "0e8a16",
@@ -188,14 +193,7 @@ ADAPTORLER = {"gemini": gemini, "openai-uyumlu": openai_uyumlu, "anthropic": ant
 
 
 def adaylar():
-    kayit = json.loads(KAYIT.read_text(encoding="utf-8"))
-    rol = kayit["roller"]["pr-inceleme"]
-    for ad in rol["sira"]:
-        s = kayit["saglayicilar"].get(ad)
-        if not s or not s.get("izinli") or not set(rol["gerekli_yetenekler"]) <= set(s["yetenekler"]):
-            continue
-        if s["tur"] in ADAPTORLER and s["modeller"] and os.environ.get(s["sir"]):
-            yield s
+    return [s for s in SAGLAYICILAR if s["tur"] in ADAPTORLER and s["modeller"] and os.environ.get(s["sir"])]
 
 
 def coz(metin):
@@ -301,7 +299,7 @@ def etiketle(pr, etiket):
 
 
 def ana():
-    saglayicilar = list(adaylar())
+    saglayicilar = adaylar()
     if not saglayicilar:
         print("::notice::İzinli ve anahtarı tanımlı AI sağlayıcısı yok, inceleme atlandı.")
         return

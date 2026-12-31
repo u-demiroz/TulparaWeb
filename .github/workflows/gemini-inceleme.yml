@@ -1,6 +1,7 @@
 name: AI inceleme
 
-# PR'daki kod değişikliğini .github/ai/saglayicilar.json'daki izinli sağlayıcıya inceletir (varsayılan Gemini),
+# Merkezi AI sistem dizininden üretilir; elle değiştirme.
+# PR'daki kod değişikliğini izinli AI sağlayıcısına inceletir (şu an Gemini),
 # sonucu PR'a tek bir Türkçe yorum olarak yazar. Hiçbir sağlayıcının anahtarı yoksa yeşil biter.
 on:
   pull_request:
@@ -33,10 +34,6 @@ jobs:
       - name: AI incelemesi
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          OPENAI_REVIEW_API_KEY: ${{ secrets.OPENAI_REVIEW_API_KEY }}
-          ANTHROPIC_REVIEW_API_KEY: ${{ secrets.ANTHROPIC_REVIEW_API_KEY }}
-          XAI_REVIEW_API_KEY: ${{ secrets.XAI_REVIEW_API_KEY }}
-          DEEPSEEK_REVIEW_API_KEY: ${{ secrets.DEEPSEEK_REVIEW_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR: ${{ github.event.pull_request.number || inputs.pr }}
         run: python3 .github/scripts/gemini_inceleme.py
