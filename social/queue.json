@@ -270,10 +270,12 @@
       "brand": "aftertext",
       "date": "2026-12-31",
       "time": "21:07",
-      "status": "hazir",
+      "status": "yayinlaniyor",
       "slides": 1,
       "caption": "Happy New Year from After Text! 🎆\n\nMay your 2027 be full of quick replies, clear plans and zero 2 a.m. \"k\" texts.\n\nSend this to the friend who needs it most. 💬\n\n#happynewyear #newyear2027 #texting #aftertext",
-      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara)."
+      "not": "Yeni yil kutlamasi (Ugur istegi, 30 Ara).",
+      "deneme": 1,
+      "sahiplenme": "2026-12-31T21:17:16+03:00"
     },
     {
       "id": "pny",
