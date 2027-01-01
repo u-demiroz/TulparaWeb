@@ -1,0 +1,30 @@
+{
+ "brand": "betanatura",
+ "id": "bn11",
+ "slides": [
+  {
+   "type": "foto",
+   "image": "betanatura/ig/bn6/bn6-2.jpg",
+   "title": "New supplement? Check these 3 first",
+   "sub": "Yes, ours too."
+  },
+  {
+   "type": "list",
+   "title": "Before the first capsule",
+   "items": [
+    [
+     "Read the amounts",
+     "Every ingredient should be listed\nwith its dose, not hidden in a blend"
+    ],
+    [
+     "Talk to your doctor",
+     "Especially if you take any medicine.\nBerberine can interact with some"
+    ],
+    [
+     "Know when to skip it",
+     "Berberine is not for use during pregnancy or breastfeeding, or for infants"
+    ]
+   ]
+  }
+ ]
+}

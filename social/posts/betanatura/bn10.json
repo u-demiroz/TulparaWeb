@@ -1,0 +1,46 @@
+{
+ "brand": "betanatura",
+ "id": "bn10",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Ingredient spotlight",
+   "title": "Zinc: small dose, big to-do list",
+   "sub": "10 mg in every daily serving of our formula."
+  },
+  {
+   "type": "list",
+   "title": "What zinc does in the body",
+   "items": [
+    [
+     "Supports normal immune function",
+     "One of its best-known roles*"
+    ],
+    [
+     "Helps enzymes do their job",
+     "Hundreds of enzymes need zinc to work*"
+    ],
+    [
+     "Plays a part in your sense of taste",
+     "Along with protein and DNA synthesis*"
+    ]
+   ]
+  },
+  {
+   "type": "verdict",
+   "label": "In one daily serving",
+   "metrics": [
+    [
+     "zinc per day",
+     "10 mg"
+    ],
+    [
+     "of Daily Value",
+     "91%"
+    ]
+   ],
+   "quote": "Food first: oysters, beef and pumpkin seeds all contain zinc.",
+   "note": "Daily Value for adults: 11 mg. *These statements have not been evaluated by the FDA."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "brand": "betanatura",
+ "id": "bn9",
+ "slides": [
+  {
+   "type": "foto",
+   "image": "betanatura/ig/bn7/bn7-1.jpg",
+   "crop": [
+    150,
+    190,
+    930,
+    640
+   ],
+   "title": "Why is berberine so yellow?",
+   "sub": "The color comes from the plant compound itself."
+  },
+  {
+   "type": "list",
+   "title": "One compound, several plants",
+   "items": [
+    [
+     "Barberry",
+     "Boiled stems and roots make a strong\nyellow dye for wool, leather and silk"
+    ],
+    [
+     "Goldenseal",
+     "A North American plant, yellow root"
+    ],
+    [
+     "Oregon grape",
+     "An evergreen shrub from the barberry family"
+    ]
+   ]
+  },
+  {
+   "type": "foto",
+   "image": "betanatura/ig/bn6/bn6-2.jpg",
+   "title": "900 mg berberine HCl a day",
+   "sub": "BetaNatura Berberine + Synbiotic, 9-in-1 formula"
+  }
+ ]
+}
