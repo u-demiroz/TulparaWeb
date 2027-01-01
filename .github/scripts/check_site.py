@@ -126,6 +126,14 @@ else:
     for extra in sorted(ld_store - card_store):
         errors.append(f"index.html: JSON-LD lists store app '{extra}' that has no card button")
 
+# Avirule's former names and domain must not come back on the pages.
+for page in ("index.html", "privacy.html", "terms.html"):
+    with open(os.path.join(ROOT, page), encoding="utf-8") as f:
+        text = f.read()
+        for old in ("Aero Comply", "easafollower.com"):
+            if old in text:
+                errors.append(f"{page}: outdated name '{old}'; the product is Avirule (avirule.com)")
+
 # Links opening a new tab must not hand window.opener to the target site.
 for page in ("index.html", "privacy.html", "terms.html"):
     with open(os.path.join(ROOT, page), encoding="utf-8") as f:
